@@ -1,0 +1,305 @@
+\hypertarget{classBox}{}\doxysection{Box Class Reference}
+\label{classBox}\index{Box@{Box}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classBox_a90c6d027ef726a38cc3b68d055fb8fdf}{Box}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classBox_a9c5ea1678d66b590ddbf714a084ba5db}{pos}}, \mbox{\hyperlink{box_8hh_a4b3ee612a86463ae6ac9babdd1b6ddcb}{Box\+Type}} \mbox{\hyperlink{classBox_a81909db6ee6800d85026105c4e383d9b}{type}})
+\begin{DoxyCompactList}\small\item\em Constructor de la caixa. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{box_8hh_a4b3ee612a86463ae6ac9babdd1b6ddcb}{Box\+Type}} \mbox{\hyperlink{classBox_a81909db6ee6800d85026105c4e383d9b}{type}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el tipus de caixa. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classBox_a9c5ea1678d66b590ddbf714a084ba5db}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual de la caixa. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBox_a57dd5e446bf7777e140abb1c5be11a7a}{paint\+\_\+box}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, int num) const
+\begin{DoxyCompactList}\small\item\em Pinta la caixa a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classBox_ae0545ccf6c9c172dbbbef8165e898577}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el rectangle que ocupa la caixa. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBox_a122c9054a6c292e2760631354ad63973}{activate}} ()
+\begin{DoxyCompactList}\small\item\em Activa la caixa (marca com a tocada). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBox_a8b200d625e8c9176acf4233a3cf97d4d}{set\+\_\+touched}} (bool v=true)
+\begin{DoxyCompactList}\small\item\em Marca la caixa com a tocada. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBox_a87a7f8dad52133d19d0aa33c20c05103}{touched}} () const
+\begin{DoxyCompactList}\small\item\em Indica si la caixa ha estat tocada. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBox_a2a36bbd5bea79ae760cbc65cfa933344}{is\+\_\+touching\+\_\+from\+\_\+below}} (const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&mario, int vel\+\_\+y) const
+\begin{DoxyCompactList}\small\item\em Comprova si \mbox{\hyperlink{classMario}{Mario}} està col·lisionant amb la caixa des de sota. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBox_a30fa2be6215646aa3b02e507e77e79cd}{start\+\_\+animation}} ()
+\begin{DoxyCompactList}\small\item\em Inicia l\textquotesingle{}animació de la caixa quan és colpejada des de sota. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classBox_a3cc840ba69865743b1f61b8b61d2fa59}{update\+\_\+animation}} ()
+\begin{DoxyCompactList}\small\item\em Actualitza la animació de la caixa (cridar cada frame). \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classBox_a18f4e3b0a9e8612ee94b23182c1646fc}{animation\+\_\+offset}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el desplaçament vertical actual de la caixa per l\textquotesingle{}animació. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classBox_a15e0cf8679c12be9d5c8868c3dbd424f}{has\+\_\+crossed\+\_\+floor\+\_\+downwards}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} plast, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pcurr) const
+\begin{DoxyCompactList}\small\item\em Comprova si un objecte ha travessat la box de dalt a baix. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classBox_a90c6d027ef726a38cc3b68d055fb8fdf}\label{classBox_a90c6d027ef726a38cc3b68d055fb8fdf}} 
+\index{Box@{Box}!Box@{Box}}
+\index{Box@{Box}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{Box()}{Box()}}
+{\footnotesize\ttfamily Box\+::\+Box (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos,  }\item[{\mbox{\hyperlink{box_8hh_a4b3ee612a86463ae6ac9babdd1b6ddcb}{Box\+Type}}}]{type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la caixa. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial. \\
+\hline
+{\em type} & Tipus de caixa. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La caixa queda inicialitzada a la posició i tipus indicats. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classBox_a122c9054a6c292e2760631354ad63973}\label{classBox_a122c9054a6c292e2760631354ad63973}} 
+\index{Box@{Box}!activate@{activate}}
+\index{activate@{activate}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{activate()}{activate()}}
+{\footnotesize\ttfamily void Box\+::activate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Activa la caixa (marca com a tocada). 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La caixa queda marcada com a tocada. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a18f4e3b0a9e8612ee94b23182c1646fc}\label{classBox_a18f4e3b0a9e8612ee94b23182c1646fc}} 
+\index{Box@{Box}!animation\_offset@{animation\_offset}}
+\index{animation\_offset@{animation\_offset}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{animation\_offset()}{animation\_offset()}}
+{\footnotesize\ttfamily int Box\+::animation\+\_\+offset (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna el desplaçament vertical actual de la caixa per l\textquotesingle{}animació. 
+
+\begin{DoxyReturn}{Returns}
+Enter amb el desplaçament en píxels (pot ser negatiu). 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_ae0545ccf6c9c172dbbbef8165e898577}\label{classBox_ae0545ccf6c9c172dbbbef8165e898577}} 
+\index{Box@{Box}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Box\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna el rectangle que ocupa la caixa. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades de la caixa. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a15e0cf8679c12be9d5c8868c3dbd424f}\label{classBox_a15e0cf8679c12be9d5c8868c3dbd424f}} 
+\index{Box@{Box}!has\_crossed\_floor\_downwards@{has\_crossed\_floor\_downwards}}
+\index{has\_crossed\_floor\_downwards@{has\_crossed\_floor\_downwards}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{has\_crossed\_floor\_downwards()}{has\_crossed\_floor\_downwards()}}
+{\footnotesize\ttfamily bool Box\+::has\+\_\+crossed\+\_\+floor\+\_\+downwards (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{plast,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pcurr }\end{DoxyParamCaption}) const}
+
+
+
+Comprova si un objecte ha travessat la box de dalt a baix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em plast} & Posició anterior de l\textquotesingle{}objecte. \\
+\hline
+{\em pcurr} & Posició actual de l\textquotesingle{}objecte. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si ha travessat la box, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Les posicions han de ser vàlides. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la box. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a2a36bbd5bea79ae760cbc65cfa933344}\label{classBox_a2a36bbd5bea79ae760cbc65cfa933344}} 
+\index{Box@{Box}!is\_touching\_from\_below@{is\_touching\_from\_below}}
+\index{is\_touching\_from\_below@{is\_touching\_from\_below}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{is\_touching\_from\_below()}{is\_touching\_from\_below()}}
+{\footnotesize\ttfamily bool Box\+::is\+\_\+touching\+\_\+from\+\_\+below (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{mario,  }\item[{int}]{vel\+\_\+y }\end{DoxyParamCaption}) const}
+
+
+
+Comprova si \mbox{\hyperlink{classMario}{Mario}} està col·lisionant amb la caixa des de sota. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mario} & Rectangle de \mbox{\hyperlink{classMario}{Mario}}. \\
+\hline
+{\em vel\+\_\+y} & Velocitat vertical de \mbox{\hyperlink{classMario}{Mario}}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si \mbox{\hyperlink{classMario}{Mario}} colpeja la caixa des de sota. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+El rectangle de \mbox{\hyperlink{classMario}{Mario}} ha d\textquotesingle{}estar ben format. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a57dd5e446bf7777e140abb1c5be11a7a}\label{classBox_a57dd5e446bf7777e140abb1c5be11a7a}} 
+\index{Box@{Box}!paint\_box@{paint\_box}}
+\index{paint\_box@{paint\_box}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{paint\_box()}{paint\_box()}}
+{\footnotesize\ttfamily void Box\+::paint\+\_\+box (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{int}]{num }\end{DoxyParamCaption}) const}
+
+
+
+Pinta la caixa a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+{\em num} & Índex del sprite a utilitzar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La caixa es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a9c5ea1678d66b590ddbf714a084ba5db}\label{classBox_a9c5ea1678d66b590ddbf714a084ba5db}} 
+\index{Box@{Box}!pos@{pos}}
+\index{pos@{pos}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Box\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual de la caixa. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició central de la caixa. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a8b200d625e8c9176acf4233a3cf97d4d}\label{classBox_a8b200d625e8c9176acf4233a3cf97d4d}} 
+\index{Box@{Box}!set\_touched@{set\_touched}}
+\index{set\_touched@{set\_touched}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{set\_touched()}{set\_touched()}}
+{\footnotesize\ttfamily void Box\+::set\+\_\+touched (\begin{DoxyParamCaption}\item[{bool}]{v = {\ttfamily true} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Marca la caixa com a tocada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em v} & Valor booleà (per defecte true). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de tocada de la caixa s\textquotesingle{}actualitza segons v. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a30fa2be6215646aa3b02e507e77e79cd}\label{classBox_a30fa2be6215646aa3b02e507e77e79cd}} 
+\index{Box@{Box}!start\_animation@{start\_animation}}
+\index{start\_animation@{start\_animation}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{start\_animation()}{start\_animation()}}
+{\footnotesize\ttfamily void Box\+::start\+\_\+animation (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Inicia l\textquotesingle{}animació de la caixa quan és colpejada des de sota. 
+
+\begin{DoxyPrecond}{Precondition}
+La caixa no ha d\textquotesingle{}estar ja animant-\/se. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}animació de la caixa comença. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a87a7f8dad52133d19d0aa33c20c05103}\label{classBox_a87a7f8dad52133d19d0aa33c20c05103}} 
+\index{Box@{Box}!touched@{touched}}
+\index{touched@{touched}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{touched()}{touched()}}
+{\footnotesize\ttfamily bool Box\+::touched (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si la caixa ha estat tocada. 
+
+\begin{DoxyReturn}{Returns}
+true si ha estat tocada, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a81909db6ee6800d85026105c4e383d9b}\label{classBox_a81909db6ee6800d85026105c4e383d9b}} 
+\index{Box@{Box}!type@{type}}
+\index{type@{type}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{type()}{type()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{box_8hh_a4b3ee612a86463ae6ac9babdd1b6ddcb}{Box\+Type}} Box\+::type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna el tipus de caixa. 
+
+\begin{DoxyReturn}{Returns}
+Tipus de la caixa (Box\+Type). 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la caixa. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classBox_a3cc840ba69865743b1f61b8b61d2fa59}\label{classBox_a3cc840ba69865743b1f61b8b61d2fa59}} 
+\index{Box@{Box}!update\_animation@{update\_animation}}
+\index{update\_animation@{update\_animation}!Box@{Box}}
+\doxysubsubsection{\texorpdfstring{update\_animation()}{update\_animation()}}
+{\footnotesize\ttfamily void Box\+::update\+\_\+animation (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Actualitza la animació de la caixa (cridar cada frame). 
+
+\begin{DoxyPrecond}{Precondition}
+Si la caixa està animant-\/se, incrementa el tick d\textquotesingle{}animació. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Actualitza l\textquotesingle{}estat de l\textquotesingle{}animació de la caixa. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{box_8hh}{box.\+hh}}\item 
+\mbox{\hyperlink{box_8cc}{box.\+cc}}\end{DoxyCompactItemize}

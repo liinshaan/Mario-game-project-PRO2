@@ -1,0 +1,274 @@
+\hypertarget{utils_8hh}{}\doxysection{utils.\+hh File Reference}
+\label{utils_8hh}\index{utils.hh@{utils.hh}}
+
+
+Declaració de funcions utilitàries per a gràfics i col·lisions.  
+
+
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include \char`\"{}geometry.\+hh\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}colors.\+hh\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}window.\+hh\char`\"{}}\newline
+Include dependency graph for utils.\+hh\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{utils_8hh__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{utils_8hh__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{utils_8cc_abbe0515c5f731a53b2b2afcc7b51a4da}{pro2\+::paint\+\_\+hline}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, int xini, int xfin, int y, pro2\+::\+Color color=pro2\+::white)
+\begin{DoxyCompactList}\small\item\em Dibuixa una línia horitzontal a la finestra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8cc_abb90df6acb9671a913c1f4d91591caae}{pro2\+::paint\+\_\+vline}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, int x, int yini, int yfin, pro2\+::\+Color color=pro2\+::white)
+\begin{DoxyCompactList}\small\item\em Dibuixa una línia vertical a la finestra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8hh_ada680859615585a1e6583f904d0d1908}{pro2\+::paint\+\_\+sprite}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} orig, const std\+::vector$<$ std\+::vector$<$ int $>$$>$ \&sprite, bool mirror)
+\begin{DoxyCompactList}\small\item\em Dibuixa una imatge/textura a la finestra a partir d\textquotesingle{}una posició \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8cc_a63d11e0cf5259620f05e6dc14dec1382}{pro2\+::paint\+\_\+square}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&r, pro2\+::\+Color color, int size)
+\begin{DoxyCompactList}\small\item\em Dibuixa un quadrat a la finestra especificada amb les propietats donades. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8cc_a211fe68ea8bd612b43f6e7c775a49ffe}{pro2\+::paint\+\_\+rect}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&r, pro2\+::\+Color color)
+\begin{DoxyCompactList}\small\item\em Dibuixa un rectangle a la finestra especificada amb les propietats donades. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{utils_8cc_af3e3fae9aae57d52b31151064984e92d}{pro2\+::collision}} (const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&a, const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&b)
+\begin{DoxyCompactList}\small\item\em Comprova si dos rectangles colideixen. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8hh_ae9732bc5ff730591f9dda459a8a2f0f6}{pro2\+::set\+\_\+pixel\+\_\+with\+\_\+scale}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pt, pro2\+::\+Color color, int scale)
+\begin{DoxyCompactList}\small\item\em Dibuixa un píxel escalat a la finestra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{utils_8hh_ac9f7ed0bea3d82e9a408289cf20ed21a}{pro2\+::paint\+\_\+sprite\+\_\+with\+\_\+scale}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} orig, const std\+::vector$<$ std\+::vector$<$ int $>$$>$ \&sprite, bool mirror, double scale)
+\begin{DoxyCompactList}\small\item\em Dibuixa un sprite a la finestra amb una escala i una opció de miratge. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Declaració de funcions utilitàries per a gràfics i col·lisions. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{utils_8cc_af3e3fae9aae57d52b31151064984e92d}\label{utils_8cc_af3e3fae9aae57d52b31151064984e92d}} 
+\index{utils.hh@{utils.hh}!collision@{collision}}
+\index{collision@{collision}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{collision()}{collision()}}
+{\footnotesize\ttfamily bool pro2\+::collision (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{a,  }\item[{const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{b }\end{DoxyParamCaption})}
+
+
+
+Comprova si dos rectangles colideixen. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Primer rectangle a comparar. \\
+\hline
+{\em b} & Segon rectangle a comparar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si els rectangles colideixen, false en cas contrari. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Els rectangles han d\textquotesingle{}estar ben formats. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat dels rectangles. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8cc_abbe0515c5f731a53b2b2afcc7b51a4da}\label{utils_8cc_abbe0515c5f731a53b2b2afcc7b51a4da}} 
+\index{utils.hh@{utils.hh}!paint\_hline@{paint\_hline}}
+\index{paint\_hline@{paint\_hline}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_hline()}{paint\_hline()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+hline (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{int}]{xini,  }\item[{int}]{xfin,  }\item[{int}]{y,  }\item[{pro2\+::\+Color}]{color = {\ttfamily pro2\+:\+:white} }\end{DoxyParamCaption})}
+
+
+
+Dibuixa una línia horitzontal a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixa la línia. \\
+\hline
+{\em xini} & Coordenada x inicial. \\
+\hline
+{\em xfin} & Coordenada x final. \\
+\hline
+{\em y} & Coordenada y. \\
+\hline
+{\em color} & Color de la línia (opcional, si no es posa es considera {\ttfamily white}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa una línia horitzontal a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8cc_a211fe68ea8bd612b43f6e7c775a49ffe}\label{utils_8cc_a211fe68ea8bd612b43f6e7c775a49ffe}} 
+\index{utils.hh@{utils.hh}!paint\_rect@{paint\_rect}}
+\index{paint\_rect@{paint\_rect}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_rect()}{paint\_rect()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+rect (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{r,  }\item[{pro2\+::\+Color}]{color }\end{DoxyParamCaption})}
+
+
+
+Dibuixa un rectangle a la finestra especificada amb les propietats donades. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra a la que pintar \\
+\hline
+{\em r} & Rectangle que defineix la posició i dimensions del quadrat. \\
+\hline
+{\em color} & Color del rectangle \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa un rectangle a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8hh_ada680859615585a1e6583f904d0d1908}\label{utils_8hh_ada680859615585a1e6583f904d0d1908}} 
+\index{utils.hh@{utils.hh}!paint\_sprite@{paint\_sprite}}
+\index{paint\_sprite@{paint\_sprite}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_sprite()}{paint\_sprite()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+sprite (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{orig,  }\item[{const std\+::vector$<$ std\+::vector$<$ int $>$$>$ \&}]{sprite,  }\item[{bool}]{mirror }\end{DoxyParamCaption})}
+
+
+
+Dibuixa una imatge/textura a la finestra a partir d\textquotesingle{}una posició 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra a la que pintar \\
+\hline
+{\em orig} & Origen (cantonada de dalt a l\textquotesingle{}esquerra) del rectangle que forma el {\itshape sprite} \\
+\hline
+{\em sprite} & Matriu de colors que representa la imatge ({\itshape sprite}). \\
+\hline
+{\em mirror} & Si cal pintar girar la textura horitzontalment \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. La matriu sprite ha de ser vàlida. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa el sprite a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8hh_ac9f7ed0bea3d82e9a408289cf20ed21a}\label{utils_8hh_ac9f7ed0bea3d82e9a408289cf20ed21a}} 
+\index{utils.hh@{utils.hh}!paint\_sprite\_with\_scale@{paint\_sprite\_with\_scale}}
+\index{paint\_sprite\_with\_scale@{paint\_sprite\_with\_scale}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_sprite\_with\_scale()}{paint\_sprite\_with\_scale()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+sprite\+\_\+with\+\_\+scale (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{orig,  }\item[{const std\+::vector$<$ std\+::vector$<$ int $>$$>$ \&}]{sprite,  }\item[{bool}]{mirror,  }\item[{double}]{scale }\end{DoxyParamCaption})}
+
+
+
+Dibuixa un sprite a la finestra amb una escala i una opció de miratge. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixarà el sprite. \\
+\hline
+{\em orig} & Coordenades (x, y) del punt inicial on es començarà a dibuixar el sprite. \\
+\hline
+{\em sprite} & Matriu de colors que representa la imatge ({\itshape sprite}). \\
+\hline
+{\em mirror} & Si cal pintar girar la textura horitzontalment \\
+\hline
+{\em scale} & Factor d\textquotesingle{}escalat que defineix la mida dels píxels dibuixats. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. La matriu sprite ha de ser vàlida. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa el sprite escalat a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8cc_a63d11e0cf5259620f05e6dc14dec1382}\label{utils_8cc_a63d11e0cf5259620f05e6dc14dec1382}} 
+\index{utils.hh@{utils.hh}!paint\_square@{paint\_square}}
+\index{paint\_square@{paint\_square}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_square()}{paint\_square()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+square (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{r,  }\item[{pro2\+::\+Color}]{color,  }\item[{int}]{size }\end{DoxyParamCaption})}
+
+
+
+Dibuixa un quadrat a la finestra especificada amb les propietats donades. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra a la que pintar \\
+\hline
+{\em r} & Rectangle que defineix la posició i dimensions del quadrat. \\
+\hline
+{\em color} & Color del quadrat \\
+\hline
+{\em size} & Mida del quadrat \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa un quadrat a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8cc_abb90df6acb9671a913c1f4d91591caae}\label{utils_8cc_abb90df6acb9671a913c1f4d91591caae}} 
+\index{utils.hh@{utils.hh}!paint\_vline@{paint\_vline}}
+\index{paint\_vline@{paint\_vline}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_vline()}{paint\_vline()}}
+{\footnotesize\ttfamily void pro2\+::paint\+\_\+vline (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{int}]{x,  }\item[{int}]{yini,  }\item[{int}]{yfin,  }\item[{pro2\+::\+Color}]{color = {\ttfamily pro2\+:\+:white} }\end{DoxyParamCaption})}
+
+
+
+Dibuixa una línia vertical a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixa la línia. \\
+\hline
+{\em xini} & Coordenada x inicial. \\
+\hline
+{\em xfin} & Coordenada x final. \\
+\hline
+{\em y} & Coordenada y. \\
+\hline
+{\em color} & Color de la línia (opcional, si no es posa es considera {\ttfamily white}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa una línia vertical a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{utils_8hh_ae9732bc5ff730591f9dda459a8a2f0f6}\label{utils_8hh_ae9732bc5ff730591f9dda459a8a2f0f6}} 
+\index{utils.hh@{utils.hh}!set\_pixel\_with\_scale@{set\_pixel\_with\_scale}}
+\index{set\_pixel\_with\_scale@{set\_pixel\_with\_scale}!utils.hh@{utils.hh}}
+\doxysubsubsection{\texorpdfstring{set\_pixel\_with\_scale()}{set\_pixel\_with\_scale()}}
+{\footnotesize\ttfamily void pro2\+::set\+\_\+pixel\+\_\+with\+\_\+scale (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pt,  }\item[{pro2\+::\+Color}]{color,  }\item[{int}]{scale }\end{DoxyParamCaption})}
+
+
+
+Dibuixa un píxel escalat a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixen els píxels. \\
+\hline
+{\em pt} & Coordenades (x, y) del punt inicial on es començarà a dibuixar. \\
+\hline
+{\em color} & Color que tindran els píxels dibuixats. \\
+\hline
+{\em scale} & Factor d\textquotesingle{}escalat que determina la quantitat de píxels a dibuixar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Es dibuixa un píxel escalat a la finestra. 
+\end{DoxyPostcond}

@@ -1,0 +1,166 @@
+\hypertarget{classPipes}{}\doxysection{Pipes Class Reference}
+\label{classPipes}\index{Pipes@{Pipes}}
+
+
+Classe que representa un tub (pipe) al mapa.  
+
+
+
+
+{\ttfamily \#include $<$pipes.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPipes_aac5edaefc7c4c022d969840e3989657f}{Pipes}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classPipes_adde5c3d040a7e7e0f9eabd2d8e297024}{pos}})
+\begin{DoxyCompactList}\small\item\em Constructor del tub. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPipes_a57529179368beae07fc8e84fc297cde3}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta el tub a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classPipes_adde5c3d040a7e7e0f9eabd2d8e297024}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual del tub. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPipes_a11167ff0e5a3e0f0c964cd5a0b4753e5}{set\+\_\+y}} (int y)
+\begin{DoxyCompactList}\small\item\em Estableix una nova coordenada Y per a la posició del tub. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classPipes_a55b39958ba4238b4fc042e3c9042ecb2}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Obtè el rectangle que envolta el tub. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classPipes_a52a15e1bac3567f578b908c7fb0e9c34}{collision\+\_\+side}} (const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&mario\+\_\+rect) const
+\begin{DoxyCompactList}\small\item\em Determina el costat de col·lisió entre \mbox{\hyperlink{classMario}{Mario}} i el tub. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa un tub (pipe) al mapa. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPipes_aac5edaefc7c4c022d969840e3989657f}\label{classPipes_aac5edaefc7c4c022d969840e3989657f}} 
+\index{Pipes@{Pipes}!Pipes@{Pipes}}
+\index{Pipes@{Pipes}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{Pipes()}{Pipes()}}
+{\footnotesize\ttfamily Pipes\+::\+Pipes (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor del tub. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial del tub. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El tub queda inicialitzat a la posició indicada. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classPipes_a52a15e1bac3567f578b908c7fb0e9c34}\label{classPipes_a52a15e1bac3567f578b908c7fb0e9c34}} 
+\index{Pipes@{Pipes}!collision\_side@{collision\_side}}
+\index{collision\_side@{collision\_side}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{collision\_side()}{collision\_side()}}
+{\footnotesize\ttfamily int Pipes\+::collision\+\_\+side (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{mario\+\_\+rect }\end{DoxyParamCaption}) const}
+
+
+
+Determina el costat de col·lisió entre \mbox{\hyperlink{classMario}{Mario}} i el tub. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em mario\+\_\+rect} & Rectangle de \mbox{\hyperlink{classMario}{Mario}}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+-\/1 si col·lisió per l\textquotesingle{}esquerra, 1 per la dreta, 2 per dalt, 0 si no hi ha col·lisió. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+El rectangle de \mbox{\hyperlink{classMario}{Mario}} ha d\textquotesingle{}estar ben format. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del tub. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPipes_a55b39958ba4238b4fc042e3c9042ecb2}\label{classPipes_a55b39958ba4238b4fc042e3c9042ecb2}} 
+\index{Pipes@{Pipes}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Pipes\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtè el rectangle que envolta el tub. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades del tub. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del tub. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPipes_a57529179368beae07fc8e84fc297cde3}\label{classPipes_a57529179368beae07fc8e84fc297cde3}} 
+\index{Pipes@{Pipes}!paint@{paint}}
+\index{paint@{paint}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Pipes\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta el tub a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra on es pinta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El tub es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPipes_adde5c3d040a7e7e0f9eabd2d8e297024}\label{classPipes_adde5c3d040a7e7e0f9eabd2d8e297024}} 
+\index{Pipes@{Pipes}!pos@{pos}}
+\index{pos@{pos}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Pipes\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual del tub. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del tub. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPipes_a11167ff0e5a3e0f0c964cd5a0b4753e5}\label{classPipes_a11167ff0e5a3e0f0c964cd5a0b4753e5}} 
+\index{Pipes@{Pipes}!set\_y@{set\_y}}
+\index{set\_y@{set\_y}!Pipes@{Pipes}}
+\doxysubsubsection{\texorpdfstring{set\_y()}{set\_y()}}
+{\footnotesize\ttfamily void Pipes\+::set\+\_\+y (\begin{DoxyParamCaption}\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix una nova coordenada Y per a la posició del tub. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em y} & Nou valor per a la coordenada Y. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La coordenada Y del tub s\textquotesingle{}actualitza. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{pipes_8hh}{pipes.\+hh}}\item 
+\mbox{\hyperlink{pipes_8cc}{pipes.\+cc}}\end{DoxyCompactItemize}

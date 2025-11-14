@@ -1,0 +1,6 @@
+<map id="mountain.hh" name="mountain.hh">
+<area shape="rect" id="node1" title="Declaració de la classe Mountain per a les muntanyes decoratives del joc." alt="" coords="50,5,154,32"/>
+<area shape="rect" id="node2" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="5,80,84,107"/>
+<area shape="rect" id="node4" href="$mountain_8cc.html" title="Implementació de la classe Mountain per a les muntanyes decoratives del joc." alt="" coords="108,80,211,107"/>
+<area shape="rect" id="node3" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="6,155,83,181"/>
+</map>

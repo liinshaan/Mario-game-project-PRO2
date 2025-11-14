@@ -1,0 +1,117 @@
+\hypertarget{classMountain}{}\doxysection{Mountain Class Reference}
+\label{classMountain}\index{Mountain@{Mountain}}
+
+
+Classe que representa una muntanya decorativa al mapa.  
+
+
+
+
+{\ttfamily \#include $<$mountain.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMountain_a83e5bdd60f97050e2a720a861d29ce75}{Mountain}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMountain_adaf07ba1bc2b628da3157a561c13bac2}{pos}})
+\begin{DoxyCompactList}\small\item\em Constructor de la muntanya. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMountain_aca5ae08af426b0b88ddeefc4eff2e025}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta la muntanya a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMountain_adaf07ba1bc2b628da3157a561c13bac2}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual de la muntanya. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classMountain_a581dae2d9e6648aa2220bd8ee6da6381}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el rectangle que ocupa la muntanya. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa una muntanya decorativa al mapa. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classMountain_a83e5bdd60f97050e2a720a861d29ce75}\label{classMountain_a83e5bdd60f97050e2a720a861d29ce75}} 
+\index{Mountain@{Mountain}!Mountain@{Mountain}}
+\index{Mountain@{Mountain}!Mountain@{Mountain}}
+\doxysubsubsection{\texorpdfstring{Mountain()}{Mountain()}}
+{\footnotesize\ttfamily Mountain\+::\+Mountain (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la muntanya. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial de la muntanya. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La muntanya queda inicialitzada a la posició indicada. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classMountain_a581dae2d9e6648aa2220bd8ee6da6381}\label{classMountain_a581dae2d9e6648aa2220bd8ee6da6381}} 
+\index{Mountain@{Mountain}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Mountain@{Mountain}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Mountain\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna el rectangle que ocupa la muntanya. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades de la muntanya. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la muntanya. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMountain_aca5ae08af426b0b88ddeefc4eff2e025}\label{classMountain_aca5ae08af426b0b88ddeefc4eff2e025}} 
+\index{Mountain@{Mountain}!paint@{paint}}
+\index{paint@{paint}!Mountain@{Mountain}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Mountain\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta la muntanya a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra on es pinta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La muntanya es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMountain_adaf07ba1bc2b628da3157a561c13bac2}\label{classMountain_adaf07ba1bc2b628da3157a561c13bac2}} 
+\index{Mountain@{Mountain}!pos@{pos}}
+\index{pos@{pos}!Mountain@{Mountain}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Mountain\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual de la muntanya. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la muntanya. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{mountain_8hh}{mountain.\+hh}}\item 
+\mbox{\hyperlink{mountain_8cc}{mountain.\+cc}}\end{DoxyCompactItemize}

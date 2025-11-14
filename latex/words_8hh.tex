@@ -1,0 +1,98 @@
+\hypertarget{words_8hh}{}\doxysection{words.\+hh File Reference}
+\label{words_8hh}\index{words.hh@{words.hh}}
+
+
+Sprites i funcions per pintar paraules a la finestra.  
+
+
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include \char`\"{}window.\+hh\char`\"{}}\newline
+{\ttfamily \#include $<$string$>$}\newline
+Include dependency graph for words.\+hh\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{words_8hh__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=141pt]{words_8hh__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{words_8hh_a499659393e9d25086e0f72a498498ce9}{letter\+\_\+index}} (char c)
+\begin{DoxyCompactList}\small\item\em Calcula l\textquotesingle{}índex de la lletra majúscula (A=0, ..., Z=25). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{words_8hh_a274b9fcc772a0435641eeb84e19f073e}{paint\+\_\+word}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} cam\+\_\+pos, const std\+::string \&word, double scale)
+\begin{DoxyCompactList}\small\item\em Dibuixa una paraula a la finestra, utilitzant sprites de lletres majúscules. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{words_8hh_a91a846fca231a48ef69a63dde9d6dec0}\label{words_8hh_a91a846fca231a48ef69a63dde9d6dec0}} 
+const std\+::vector$<$ std\+::vector$<$ std\+::vector$<$ int $>$ $>$ $>$ \mbox{\hyperlink{words_8hh_a91a846fca231a48ef69a63dde9d6dec0}{letters\+\_\+sprites}}
+\begin{DoxyCompactList}\small\item\em Vector de sprites per a les lletres majúscules (A-\/Z). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sprites i funcions per pintar paraules a la finestra. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{words_8hh_a499659393e9d25086e0f72a498498ce9}\label{words_8hh_a499659393e9d25086e0f72a498498ce9}} 
+\index{words.hh@{words.hh}!letter\_index@{letter\_index}}
+\index{letter\_index@{letter\_index}!words.hh@{words.hh}}
+\doxysubsubsection{\texorpdfstring{letter\_index()}{letter\_index()}}
+{\footnotesize\ttfamily int letter\+\_\+index (\begin{DoxyParamCaption}\item[{char}]{c }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Calcula l\textquotesingle{}índex de la lletra majúscula (A=0, ..., Z=25). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em c} & Caràcter de la lletra majúscula. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Índex corresponent a la lletra (A=0, ..., Z=25). 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+c ha de ser una lletra majúscula (\textquotesingle{}A\textquotesingle{}-\/\textquotesingle{}Z\textquotesingle{}). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat global. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{words_8hh_a274b9fcc772a0435641eeb84e19f073e}\label{words_8hh_a274b9fcc772a0435641eeb84e19f073e}} 
+\index{words.hh@{words.hh}!paint\_word@{paint\_word}}
+\index{paint\_word@{paint\_word}!words.hh@{words.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_word()}{paint\_word()}}
+{\footnotesize\ttfamily void paint\+\_\+word (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{cam\+\_\+pos,  }\item[{const std\+::string \&}]{word,  }\item[{double}]{scale }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Dibuixa una paraula a la finestra, utilitzant sprites de lletres majúscules. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixarà la paraula. \\
+\hline
+{\em cam\+\_\+pos} & Coordenades relatives a la posició de la càmera on es vol dibuixar la paraula. \\
+\hline
+{\em word} & Paraula a dibuixar (només lletres majúscules i espais). \\
+\hline
+{\em scale} & Factor d\textquotesingle{}escalat per la mida i separació de les lletres. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. La paraula ha de contenir només lletres majúscules i espais. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La paraula es dibuixa a la finestra, lletra a lletra, amb l\textquotesingle{}escala indicada. 
+\end{DoxyPostcond}

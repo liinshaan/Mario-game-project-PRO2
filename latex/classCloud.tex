@@ -1,0 +1,117 @@
+\hypertarget{classCloud}{}\doxysection{Cloud Class Reference}
+\label{classCloud}\index{Cloud@{Cloud}}
+
+
+Classe que representa un núvol decoratiu al mapa.  
+
+
+
+
+{\ttfamily \#include $<$cloud.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCloud_a1b4468e0471f3ab9cb3858ee12ca52f2}{Cloud}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classCloud_a0de055e02d22c3052cae1344e812ced2}{pos}})
+\begin{DoxyCompactList}\small\item\em Constructor del núvol. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCloud_a1f6c7f0f24dc22639a5a00ac3620357e}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta el núvol a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classCloud_a0de055e02d22c3052cae1344e812ced2}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual del núvol. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classCloud_a2a01ca41a841e38d28af27bf7fff24b7}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el rectangle que ocupa el núvol. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa un núvol decoratiu al mapa. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCloud_a1b4468e0471f3ab9cb3858ee12ca52f2}\label{classCloud_a1b4468e0471f3ab9cb3858ee12ca52f2}} 
+\index{Cloud@{Cloud}!Cloud@{Cloud}}
+\index{Cloud@{Cloud}!Cloud@{Cloud}}
+\doxysubsubsection{\texorpdfstring{Cloud()}{Cloud()}}
+{\footnotesize\ttfamily Cloud\+::\+Cloud (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor del núvol. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial del núvol. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El núvol queda inicialitzat a la posició indicada. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCloud_a2a01ca41a841e38d28af27bf7fff24b7}\label{classCloud_a2a01ca41a841e38d28af27bf7fff24b7}} 
+\index{Cloud@{Cloud}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Cloud@{Cloud}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Cloud\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Retorna el rectangle que ocupa el núvol. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades del núvol. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del núvol. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCloud_a1f6c7f0f24dc22639a5a00ac3620357e}\label{classCloud_a1f6c7f0f24dc22639a5a00ac3620357e}} 
+\index{Cloud@{Cloud}!paint@{paint}}
+\index{paint@{paint}!Cloud@{Cloud}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Cloud\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta el núvol a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra on es pinta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El núvol es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCloud_a0de055e02d22c3052cae1344e812ced2}\label{classCloud_a0de055e02d22c3052cae1344e812ced2}} 
+\index{Cloud@{Cloud}!pos@{pos}}
+\index{pos@{pos}!Cloud@{Cloud}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Cloud\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual del núvol. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del núvol. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{cloud_8hh}{cloud.\+hh}}\item 
+\mbox{\hyperlink{cloud_8cc}{cloud.\+cc}}\end{DoxyCompactItemize}

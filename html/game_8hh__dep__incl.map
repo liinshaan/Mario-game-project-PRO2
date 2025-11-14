@@ -1,0 +1,4 @@
+<map id="game.hh" name="game.hh">
+<area shape="rect" id="node1" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="5,5,84,32"/>
+<area shape="rect" id="node2" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="6,80,83,107"/>
+</map>

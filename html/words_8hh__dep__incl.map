@@ -1,0 +1,5 @@
+<map id="words.hh" name="words.hh">
+<area shape="rect" id="node1" title="Sprites i funcions per pintar paraules a la finestra." alt="" coords="5,5,87,32"/>
+<area shape="rect" id="node2" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="7,80,85,107"/>
+<area shape="rect" id="node3" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="7,155,85,181"/>
+</map>

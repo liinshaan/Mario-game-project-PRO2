@@ -1,0 +1,220 @@
+\hypertarget{classPlatform}{}\doxysection{Platform Class Reference}
+\label{classPlatform}\index{Platform@{Platform}}
+
+
+Classe que representa una plataforma del mapa.  
+
+
+
+
+{\ttfamily \#include $<$platform.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPlatform_a52028ea2984cbfdf8e9f42ee87f66cfe}{Platform}} ()
+\begin{DoxyCompactList}\small\item\em Constructor per defecte (plataforma buida). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPlatform_a91871e5a88901d48593ba752f8f71c54}{Platform}} (int \mbox{\hyperlink{classPlatform_aaf35cacf5bafafd352607a6897990b65}{left}}, int \mbox{\hyperlink{classPlatform_a4ce552d100551482cd970bc11ea203cd}{right}}, int \mbox{\hyperlink{classPlatform_ae2f6ce1275d5add01a7af60474321bd5}{top}}, int \mbox{\hyperlink{classPlatform_a3ecf2d404215154d7abcd692aa16e3cd}{bottom}})
+\begin{DoxyCompactList}\small\item\em Constructor amb coordenades. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPlatform_a73a1afa2b57fce20cb692f1679ea782e}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta la plataforma a la finestra. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classPlatform_a433b419b896a57783db4c8ad2f5534b2}{has\+\_\+crossed\+\_\+floor\+\_\+downwards}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} plast, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pcurr) const
+\begin{DoxyCompactList}\small\item\em Comprova si un objecte ha travessat la plataforma de dalt a baix. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classPlatform_ae2f6ce1275d5add01a7af60474321bd5}{top}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la coordenada superior de la plataforma. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classPlatform_a3ecf2d404215154d7abcd692aa16e3cd}{bottom}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la coordenada inferior de la plataforma. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classPlatform_aaf35cacf5bafafd352607a6897990b65}{left}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la coordenada esquerra de la plataforma. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classPlatform_a4ce552d100551482cd970bc11ea203cd}{right}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la coordenada dreta de la plataforma. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classPlatform_a16a47c819406b8b30b8c28d63f272447}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el rectangle que ocupa la plataforma. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa una plataforma del mapa. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPlatform_a52028ea2984cbfdf8e9f42ee87f66cfe}\label{classPlatform_a52028ea2984cbfdf8e9f42ee87f66cfe}} 
+\index{Platform@{Platform}!Platform@{Platform}}
+\index{Platform@{Platform}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{Platform()}{Platform()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Platform\+::\+Platform (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor per defecte (plataforma buida). 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Plataforma inicialitzada amb coordenades zero. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_a91871e5a88901d48593ba752f8f71c54}\label{classPlatform_a91871e5a88901d48593ba752f8f71c54}} 
+\index{Platform@{Platform}!Platform@{Platform}}
+\index{Platform@{Platform}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{Platform()}{Platform()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Platform\+::\+Platform (\begin{DoxyParamCaption}\item[{int}]{left,  }\item[{int}]{right,  }\item[{int}]{top,  }\item[{int}]{bottom }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor amb coordenades. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em left} & Coordenada esquerra. \\
+\hline
+{\em right} & Coordenada dreta. \\
+\hline
+{\em top} & Coordenada superior. \\
+\hline
+{\em bottom} & Coordenada inferior. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Plataforma inicialitzada amb les coordenades donades. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classPlatform_a3ecf2d404215154d7abcd692aa16e3cd}\label{classPlatform_a3ecf2d404215154d7abcd692aa16e3cd}} 
+\index{Platform@{Platform}!bottom@{bottom}}
+\index{bottom@{bottom}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{bottom()}{bottom()}}
+{\footnotesize\ttfamily int Platform\+::bottom (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la coordenada inferior de la plataforma. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_a16a47c819406b8b30b8c28d63f272447}\label{classPlatform_a16a47c819406b8b30b8c28d63f272447}} 
+\index{Platform@{Platform}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Platform\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna el rectangle que ocupa la plataforma. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades de la plataforma. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_a433b419b896a57783db4c8ad2f5534b2}\label{classPlatform_a433b419b896a57783db4c8ad2f5534b2}} 
+\index{Platform@{Platform}!has\_crossed\_floor\_downwards@{has\_crossed\_floor\_downwards}}
+\index{has\_crossed\_floor\_downwards@{has\_crossed\_floor\_downwards}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{has\_crossed\_floor\_downwards()}{has\_crossed\_floor\_downwards()}}
+{\footnotesize\ttfamily bool Platform\+::has\+\_\+crossed\+\_\+floor\+\_\+downwards (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{plast,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pcurr }\end{DoxyParamCaption}) const}
+
+
+
+Comprova si un objecte ha travessat la plataforma de dalt a baix. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em plast} & Posició anterior de l\textquotesingle{}objecte. \\
+\hline
+{\em pcurr} & Posició actual de l\textquotesingle{}objecte. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true si ha travessat la plataforma, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Les posicions han de ser vàlides. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_aaf35cacf5bafafd352607a6897990b65}\label{classPlatform_aaf35cacf5bafafd352607a6897990b65}} 
+\index{Platform@{Platform}!left@{left}}
+\index{left@{left}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{left()}{left()}}
+{\footnotesize\ttfamily int Platform\+::left (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la coordenada esquerra de la plataforma. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_a73a1afa2b57fce20cb692f1679ea782e}\label{classPlatform_a73a1afa2b57fce20cb692f1679ea782e}} 
+\index{Platform@{Platform}!paint@{paint}}
+\index{paint@{paint}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Platform\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta la plataforma a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La plataforma es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_a4ce552d100551482cd970bc11ea203cd}\label{classPlatform_a4ce552d100551482cd970bc11ea203cd}} 
+\index{Platform@{Platform}!right@{right}}
+\index{right@{right}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{right()}{right()}}
+{\footnotesize\ttfamily int Platform\+::right (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la coordenada dreta de la plataforma. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classPlatform_ae2f6ce1275d5add01a7af60474321bd5}\label{classPlatform_ae2f6ce1275d5add01a7af60474321bd5}} 
+\index{Platform@{Platform}!top@{top}}
+\index{top@{top}!Platform@{Platform}}
+\doxysubsubsection{\texorpdfstring{top()}{top()}}
+{\footnotesize\ttfamily int Platform\+::top (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la coordenada superior de la plataforma. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la plataforma. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{platform_8hh}{platform.\+hh}}\item 
+\mbox{\hyperlink{platform_8cc}{platform.\+cc}}\end{DoxyCompactItemize}

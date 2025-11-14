@@ -1,0 +1,130 @@
+\hypertarget{classGame}{}\doxysection{Game Class Reference}
+\label{classGame}\index{Game@{Game}}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classGame_a5bc07cf8947858f32637943836cc6f8e}{Game}} (int width, int height)
+\begin{DoxyCompactList}\small\item\em Constructor principal del joc. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGame_a3661c777f12e357cdc0b3727b2f73412}{update}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window)
+\begin{DoxyCompactList}\small\item\em Actualitza l\textquotesingle{}estat del joc (crida a update\+\_\+objects i update\+\_\+camera). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classGame_af3e3428a12b9944fefb663f2fe560529}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window)
+\begin{DoxyCompactList}\small\item\em Pinta tots els objectes del joc a la finestra. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classGame_a48d38b110cb6558e69b1920bb31406db}{is\+\_\+finished}} () const
+\begin{DoxyCompactList}\small\item\em Retorna si el joc ha acabat. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classGame_a3fef163aab28f7a4de1abb8d08794e7f}{is\+\_\+paused}} () const
+\begin{DoxyCompactList}\small\item\em Retorna si el joc està en pausa. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classGame_a5bc07cf8947858f32637943836cc6f8e}\label{classGame_a5bc07cf8947858f32637943836cc6f8e}} 
+\index{Game@{Game}!Game@{Game}}
+\index{Game@{Game}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{Game()}{Game()}}
+{\footnotesize\ttfamily Game\+::\+Game (\begin{DoxyParamCaption}\item[{int}]{width,  }\item[{int}]{height }\end{DoxyParamCaption})}
+
+
+
+Constructor principal del joc. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em width} & Amplada de la finestra. \\
+\hline
+{\em height} & Alçada de la finestra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El joc queda inicialitzat amb la mida de finestra indicada. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classGame_a48d38b110cb6558e69b1920bb31406db}\label{classGame_a48d38b110cb6558e69b1920bb31406db}} 
+\index{Game@{Game}!is\_finished@{is\_finished}}
+\index{is\_finished@{is\_finished}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{is\_finished()}{is\_finished()}}
+{\footnotesize\ttfamily bool Game\+::is\+\_\+finished (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna si el joc ha acabat. 
+
+\begin{DoxyReturn}{Returns}
+true si el joc ha acabat, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del joc. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classGame_a3fef163aab28f7a4de1abb8d08794e7f}\label{classGame_a3fef163aab28f7a4de1abb8d08794e7f}} 
+\index{Game@{Game}!is\_paused@{is\_paused}}
+\index{is\_paused@{is\_paused}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{is\_paused()}{is\_paused()}}
+{\footnotesize\ttfamily bool Game\+::is\+\_\+paused (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna si el joc està en pausa. 
+
+\begin{DoxyReturn}{Returns}
+true si el joc està en pausa, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del joc. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classGame_af3e3428a12b9944fefb663f2fe560529}\label{classGame_af3e3428a12b9944fefb663f2fe560529}} 
+\index{Game@{Game}!paint@{paint}}
+\index{paint@{paint}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Game\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption})}
+
+
+
+Pinta tots els objectes del joc a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra del joc. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Els objectes del joc es dibuixen a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classGame_a3661c777f12e357cdc0b3727b2f73412}\label{classGame_a3661c777f12e357cdc0b3727b2f73412}} 
+\index{Game@{Game}!update@{update}}
+\index{update@{update}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Game\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption})}
+
+
+
+Actualitza l\textquotesingle{}estat del joc (crida a update\+\_\+objects i update\+\_\+camera). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra del joc. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat del joc i dels objectes es pot veure modificat. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{game_8hh}{game.\+hh}}\item 
+\mbox{\hyperlink{game_8cc}{game.\+cc}}\end{DoxyCompactItemize}

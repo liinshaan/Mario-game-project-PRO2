@@ -1,0 +1,7 @@
+<map id="mario.hh" name="mario.hh">
+<area shape="rect" id="node1" title="Declaració de la classe Mario per al personatge principal del joc." alt="" coords="96,5,176,32"/>
+<area shape="rect" id="node2" href="$coin_8cc.html" title="Implementació de la classe Coin per a les monedes del joc." alt="" coords="5,80,72,107"/>
+<area shape="rect" id="node3" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="97,80,175,107"/>
+<area shape="rect" id="node5" href="$mario_8cc.html" title="Implementació de la classe Mario i la seva lògica de moviment i col·lisions." alt="" coords="199,80,278,107"/>
+<area shape="rect" id="node4" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="97,155,175,181"/>
+</map>

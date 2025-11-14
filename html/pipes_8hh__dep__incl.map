@@ -1,0 +1,12 @@
+<map id="pipes.hh" name="pipes.hh">
+<area shape="rect" id="node1" title="Declaració de la classe Pipes per als tubs del joc." alt="" coords="217,5,294,32"/>
+<area shape="rect" id="node2" href="$coin_8hh.html" title="Classe que representa una moneda al joc." alt="" coords="312,155,381,181"/>
+<area shape="rect" id="node4" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="107,229,186,256"/>
+<area shape="rect" id="node6" href="$mario_8hh.html" title="Declaració de la classe Mario per al personatge principal del joc." alt="" coords="208,155,288,181"/>
+<area shape="rect" id="node8" href="$mushroom_8hh.html" title="Declaració de la classe Mushroom per als bolets del joc." alt="" coords="106,80,218,107"/>
+<area shape="rect" id="node10" href="$pipes_8cc.html" title="Implementació de la classe Pipes per als tubs del joc." alt="" coords="344,80,418,107"/>
+<area shape="rect" id="node3" href="$coin_8cc.html" title="Implementació de la classe Coin per a les monedes del joc." alt="" coords="313,229,380,256"/>
+<area shape="rect" id="node5" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="108,304,185,331"/>
+<area shape="rect" id="node7" href="$mario_8cc.html" title="Implementació de la classe Mario i la seva lògica de moviment i col·lisions." alt="" coords="210,229,288,256"/>
+<area shape="rect" id="node9" href="$mushroom_8cc.html" title="Implementació de la classe Mushroom per als bolets del joc." alt="" coords="22,155,132,181"/>
+</map>

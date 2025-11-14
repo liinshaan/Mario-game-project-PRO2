@@ -1,0 +1,6 @@
+<map id="cloud.hh" name="cloud.hh">
+<area shape="rect" id="node1" title="Declaració de la classe Cloud per als núvols decoratius del joc." alt="" coords="55,5,132,32"/>
+<area shape="rect" id="node2" href="$cloud_8cc.html" title="Implementació de la classe Cloud per als núvols decoratius del joc." alt="" coords="5,80,80,107"/>
+<area shape="rect" id="node3" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="105,80,183,107"/>
+<area shape="rect" id="node4" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="105,155,183,181"/>
+</map>

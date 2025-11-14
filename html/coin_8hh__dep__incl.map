@@ -1,0 +1,6 @@
+<map id="coin.hh" name="coin.hh">
+<area shape="rect" id="node1" title="Classe que representa una moneda al joc." alt="" coords="52,5,121,32"/>
+<area shape="rect" id="node2" href="$coin_8cc.html" title="Implementació de la classe Coin per a les monedes del joc." alt="" coords="5,80,72,107"/>
+<area shape="rect" id="node3" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="97,80,175,107"/>
+<area shape="rect" id="node4" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="97,155,175,181"/>
+</map>

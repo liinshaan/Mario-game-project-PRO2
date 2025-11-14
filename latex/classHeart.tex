@@ -1,0 +1,125 @@
+\hypertarget{classHeart}{}\doxysection{Heart Class Reference}
+\label{classHeart}\index{Heart@{Heart}}
+
+
+Classe que representa un cor (vida) a la pantalla.  
+
+
+
+
+{\ttfamily \#include $<$heart.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classHeart_a103b529b72ed79f88e383ba6ebad3ab7}{Heart}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pos)
+\begin{DoxyCompactList}\small\item\em Constructor del cor. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classHeart_ad8ed0488c998371642cd038f47fb1f0a}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta el cor a la finestra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classHeart_aa695629c2d767c4e41b500056e200d69}{paint\+\_\+scaled}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pos, double scale) const
+\begin{DoxyCompactList}\small\item\em Pinta el cor a la finestra amb una escala determinada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classHeart_aeed24ff633245f701a014ad2fe38e503}{set\+\_\+pos}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} pos)
+\begin{DoxyCompactList}\small\item\em Estableix la nova posició del cor. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa un cor (vida) a la pantalla. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classHeart_a103b529b72ed79f88e383ba6ebad3ab7}\label{classHeart_a103b529b72ed79f88e383ba6ebad3ab7}} 
+\index{Heart@{Heart}!Heart@{Heart}}
+\index{Heart@{Heart}!Heart@{Heart}}
+\doxysubsubsection{\texorpdfstring{Heart()}{Heart()}}
+{\footnotesize\ttfamily Heart\+::\+Heart (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor del cor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial del cor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El cor queda inicialitzat a la posició indicada. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classHeart_ad8ed0488c998371642cd038f47fb1f0a}\label{classHeart_ad8ed0488c998371642cd038f47fb1f0a}} 
+\index{Heart@{Heart}!paint@{paint}}
+\index{paint@{paint}!Heart@{Heart}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Heart\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta el cor a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra on es pinta. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El cor es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classHeart_aa695629c2d767c4e41b500056e200d69}\label{classHeart_aa695629c2d767c4e41b500056e200d69}} 
+\index{Heart@{Heart}!paint\_scaled@{paint\_scaled}}
+\index{paint\_scaled@{paint\_scaled}!Heart@{Heart}}
+\doxysubsubsection{\texorpdfstring{paint\_scaled()}{paint\_scaled()}}
+{\footnotesize\ttfamily void Heart\+::paint\+\_\+scaled (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos,  }\item[{double}]{scale }\end{DoxyParamCaption}) const}
+
+
+
+Pinta el cor a la finestra amb una escala determinada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra on es pinta. \\
+\hline
+{\em pos} & Posició on es pinta el cor. \\
+\hline
+{\em scale} & Escala de dibuix del cor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El cor es dibuixa a la finestra amb l\textquotesingle{}escala indicada. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classHeart_aeed24ff633245f701a014ad2fe38e503}\label{classHeart_aeed24ff633245f701a014ad2fe38e503}} 
+\index{Heart@{Heart}!set\_pos@{set\_pos}}
+\index{set\_pos@{set\_pos}!Heart@{Heart}}
+\doxysubsubsection{\texorpdfstring{set\_pos()}{set\_pos()}}
+{\footnotesize\ttfamily void Heart\+::set\+\_\+pos (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix la nova posició del cor. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Nova posició que es vol assignar al cor. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La posició del cor s\textquotesingle{}actualitza. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{heart_8hh}{heart.\+hh}}\item 
+\mbox{\hyperlink{heart_8cc}{heart.\+cc}}\end{DoxyCompactItemize}

@@ -1,0 +1,182 @@
+\hypertarget{classFinder}{}\doxysection{Finder$<$ T $>$ Class Template Reference}
+\label{classFinder}\index{Finder$<$ T $>$@{Finder$<$ T $>$}}
+
+
+Classe per gestionar objectes espacials en una quadrícula per consultar-\/ho amb eficiencia.  
+
+
+
+
+{\ttfamily \#include $<$finder.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classFinder_a8a823378bec0a23c9fa080f2332999ad}{Finder}} ()
+\begin{DoxyCompactList}\small\item\em Constructor per defecte. Fa servir una mida de cel·la de 100 unitats. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classFinder_ae4e0e45c96a79e2b4545c89125b5551c}{Finder}} (int n)
+\begin{DoxyCompactList}\small\item\em Constructor amb mida de cel·la personalitzada. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFinder_a60b26c2f502472b2d58823bddea14e7b}{add}} (T $\ast$t)
+\begin{DoxyCompactList}\small\item\em Afegeix un objecte a la quadrícula. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFinder_a6c6f6492df6b83891eaafe534b6f4051}{remove}} (T $\ast$t)
+\begin{DoxyCompactList}\small\item\em Elimina un objecte de la quadrícula. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFinder_a429914516be45896a1049253e768160a}{update}} (T $\ast$t)
+\begin{DoxyCompactList}\small\item\em Actualitza la posició d’un objecte a la quadrícula. \end{DoxyCompactList}\item 
+std\+::set$<$ T $\ast$ $>$ \mbox{\hyperlink{classFinder_a34ff46d69cde028fe645ea9994f24425}{query}} (const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&rect) const
+\begin{DoxyCompactList}\small\item\em Retorna el conjunt d\textquotesingle{}objectes amb rectangles total o parcialment dins de {\ttfamily rect}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+\subsubsection*{template$<$typename T$>$\newline
+class Finder$<$ T $>$}
+
+Classe per gestionar objectes espacials en una quadrícula per consultar-\/ho amb eficiencia. 
+
+Utilitza una quadrícula de cel·les de mida fixa per accelerar les operacions d\textquotesingle{}afegir, eliminar, actualitzar i consultar objectes que ocupen un rectangle en un espai 2D.
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em T} & Tipus dels objectes emmagatzemats. Es requereix que tinguin un mètode {\ttfamily get\+\_\+rect()} que retorni un {\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}}}. \\
+\hline
+\end{DoxyTemplParams}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classFinder_a8a823378bec0a23c9fa080f2332999ad}\label{classFinder_a8a823378bec0a23c9fa080f2332999ad}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!Finder@{Finder}}
+\index{Finder@{Finder}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Finder()}{Finder()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+\mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::\mbox{\hyperlink{classFinder}{Finder}} (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor per defecte. Fa servir una mida de cel·la de 100 unitats. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Crea una quadrícula amb cel·les de mida 100. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classFinder_ae4e0e45c96a79e2b4545c89125b5551c}\label{classFinder_ae4e0e45c96a79e2b4545c89125b5551c}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!Finder@{Finder}}
+\index{Finder@{Finder}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{Finder()}{Finder()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+\mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::\mbox{\hyperlink{classFinder}{Finder}} (\begin{DoxyParamCaption}\item[{int}]{n }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor amb mida de cel·la personalitzada. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em n} & Mida de cel·la a utilitzar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+n $>$ 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Crea una quadrícula amb cel·les de mida n. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classFinder_a60b26c2f502472b2d58823bddea14e7b}\label{classFinder_a60b26c2f502472b2d58823bddea14e7b}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!add@{add}}
+\index{add@{add}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{add()}{add()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+void \mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::add (\begin{DoxyParamCaption}\item[{T $\ast$}]{t }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Afegeix un objecte a la quadrícula. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t} & Punter a l\textquotesingle{}objecte que es vol afegir. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+t no pot ser nullptr i ha de tenir un mètode get\+\_\+rect(). 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}objecte queda afegit a la quadrícula. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classFinder_a34ff46d69cde028fe645ea9994f24425}\label{classFinder_a34ff46d69cde028fe645ea9994f24425}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!query@{query}}
+\index{query@{query}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+std\+::set$<$T$\ast$$>$ \mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::query (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \&}]{rect }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna el conjunt d\textquotesingle{}objectes amb rectangles total o parcialment dins de {\ttfamily rect}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em rect} & El rectangle de cerca. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Un conjunt de punters a objectes que tenen un rectangle parcial o totalment dins de {\ttfamily rect}. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+rect ha d\textquotesingle{}estar ben format. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la quadrícula ni dels objectes. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classFinder_a6c6f6492df6b83891eaafe534b6f4051}\label{classFinder_a6c6f6492df6b83891eaafe534b6f4051}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!remove@{remove}}
+\index{remove@{remove}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+void \mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::remove (\begin{DoxyParamCaption}\item[{T $\ast$}]{t }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Elimina un objecte de la quadrícula. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t} & Punter a l\textquotesingle{}objecte que es vol eliminar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+t ha d\textquotesingle{}haver estat afegit prèviament amb \mbox{\hyperlink{classFinder_a60b26c2f502472b2d58823bddea14e7b}{add()}}. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}objecte queda eliminat de la quadrícula. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classFinder_a429914516be45896a1049253e768160a}\label{classFinder_a429914516be45896a1049253e768160a}} 
+\index{Finder$<$ T $>$@{Finder$<$ T $>$}!update@{update}}
+\index{update@{update}!Finder$<$ T $>$@{Finder$<$ T $>$}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily template$<$typename T $>$ \\
+void \mbox{\hyperlink{classFinder}{Finder}}$<$ T $>$\+::update (\begin{DoxyParamCaption}\item[{T $\ast$}]{t }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Actualitza la posició d’un objecte a la quadrícula. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em t} & Punter a l\textquotesingle{}objecte que es vol actualitzar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+t ha d\textquotesingle{}haver estat afegit prèviament amb \mbox{\hyperlink{classFinder_a60b26c2f502472b2d58823bddea14e7b}{add()}}. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}objecte es reubica a la quadrícula segons la seva nova posició. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{finder_8hh}{finder.\+hh}}\end{DoxyCompactItemize}

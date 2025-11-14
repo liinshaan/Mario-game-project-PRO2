@@ -1,0 +1,322 @@
+\hypertarget{classCoin}{}\doxysection{Coin Class Reference}
+\label{classCoin}\index{Coin@{Coin}}
+
+
+Classe que representa una moneda al joc.  
+
+
+
+
+{\ttfamily \#include $<$coin.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCoin_aafc08c3899c7704e2155006154ee9436}{Coin}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classCoin_aa479070d1138d691c0a6dc0e84f97c8c}{pos}}, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} speed\+\_\+, int \mbox{\hyperlink{classCoin_a7ced4d5e8de14d77bb1c028cc8b58f7c}{value}}=1)
+\begin{DoxyCompactList}\small\item\em Constructor de la moneda. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCoin_a7032c5e828d92af5ca1eddd7a4cfba5f}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta la moneda a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classCoin_aa479070d1138d691c0a6dc0e84f97c8c}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual de la moneda. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classCoin_a490769f772128b02262ddec416119b82}{speed}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la velocitat actual de la moneda. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCoin_a89f04704af14ec39bd63e4edf1bf1a88}{set\+\_\+y}} (int y)
+\begin{DoxyCompactList}\small\item\em Estableix una nova coordenada Y per a la posició de la moneda. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCoin_ae90c749c34514f083fe37a17e2574512}{set\+\_\+grounded}} (bool grounded)
+\begin{DoxyCompactList}\small\item\em Estableix si la moneda està a terra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCoin_ac8e6e9af6d5ba1597c00a3ac03b87570}{set\+\_\+lifetime}} (int frames)
+\begin{DoxyCompactList}\small\item\em Estableix la vida temporal de la moneda (en frames). \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCoin_a0bd4d1345a2fd6ca2154ed8334fc4de6}{to\+\_\+remove}} () const
+\begin{DoxyCompactList}\small\item\em Indica si la moneda s\textquotesingle{}ha d\textquotesingle{}eliminar. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classCoin_a64d9b28d0beda675f6bc97020fb15fd6}{is\+\_\+temporary}} () const
+\begin{DoxyCompactList}\small\item\em Indica si la moneda és temporal (de mistery box). \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCoin_af01e463b41d9e73005b144db4f746391}{lifetime\+\_\+frames}} () const
+\begin{DoxyCompactList}\small\item\em Retorna els frames de vida restants (només per monedes temporals). \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCoin_a7ced4d5e8de14d77bb1c028cc8b58f7c}{value}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el valor de la moneda. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCoin_a7d894277a7abf0cfe68032c49cada3a9}{update}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&platforms, const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&pipes)
+\begin{DoxyCompactList}\small\item\em Actualitza l\textquotesingle{}estat de la moneda (moviment, col·lisions, vida). \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classCoin_ab5b4e07196af6095587bebf8a3a3484a}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Obtè el rectangle que envolta la moneda. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa una moneda al joc. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classCoin_aafc08c3899c7704e2155006154ee9436}\label{classCoin_aafc08c3899c7704e2155006154ee9436}} 
+\index{Coin@{Coin}!Coin@{Coin}}
+\index{Coin@{Coin}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{Coin()}{Coin()}}
+{\footnotesize\ttfamily Coin\+::\+Coin (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{speed\+\_\+,  }\item[{int}]{value = {\ttfamily 1} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de la moneda. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial. \\
+\hline
+{\em speed\+\_\+} & Velocitat inicial. \\
+\hline
+{\em value} & Valor de la moneda. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La moneda queda inicialitzada amb la posició, velocitat i valor indicats. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCoin_ab5b4e07196af6095587bebf8a3a3484a}\label{classCoin_ab5b4e07196af6095587bebf8a3a3484a}} 
+\index{Coin@{Coin}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Coin\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Obtè el rectangle que envolta la moneda. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades de la moneda. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a64d9b28d0beda675f6bc97020fb15fd6}\label{classCoin_a64d9b28d0beda675f6bc97020fb15fd6}} 
+\index{Coin@{Coin}!is\_temporary@{is\_temporary}}
+\index{is\_temporary@{is\_temporary}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{is\_temporary()}{is\_temporary()}}
+{\footnotesize\ttfamily bool Coin\+::is\+\_\+temporary (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si la moneda és temporal (de mistery box). 
+
+\begin{DoxyReturn}{Returns}
+true si és temporal, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_af01e463b41d9e73005b144db4f746391}\label{classCoin_af01e463b41d9e73005b144db4f746391}} 
+\index{Coin@{Coin}!lifetime\_frames@{lifetime\_frames}}
+\index{lifetime\_frames@{lifetime\_frames}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{lifetime\_frames()}{lifetime\_frames()}}
+{\footnotesize\ttfamily int Coin\+::lifetime\+\_\+frames (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna els frames de vida restants (només per monedes temporals). 
+
+\begin{DoxyReturn}{Returns}
+Nombre de frames restants. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a7032c5e828d92af5ca1eddd7a4cfba5f}\label{classCoin_a7032c5e828d92af5ca1eddd7a4cfba5f}} 
+\index{Coin@{Coin}!paint@{paint}}
+\index{paint@{paint}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Coin\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta la moneda a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La moneda es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_aa479070d1138d691c0a6dc0e84f97c8c}\label{classCoin_aa479070d1138d691c0a6dc0e84f97c8c}} 
+\index{Coin@{Coin}!pos@{pos}}
+\index{pos@{pos}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Coin\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual de la moneda. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_ae90c749c34514f083fe37a17e2574512}\label{classCoin_ae90c749c34514f083fe37a17e2574512}} 
+\index{Coin@{Coin}!set\_grounded@{set\_grounded}}
+\index{set\_grounded@{set\_grounded}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{set\_grounded()}{set\_grounded()}}
+{\footnotesize\ttfamily void Coin\+::set\+\_\+grounded (\begin{DoxyParamCaption}\item[{bool}]{grounded }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix si la moneda està a terra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em grounded} & Valor booleà. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de grounded de la moneda s\textquotesingle{}actualitza i la velocitat vertical es posa a 0 si grounded és true. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_ac8e6e9af6d5ba1597c00a3ac03b87570}\label{classCoin_ac8e6e9af6d5ba1597c00a3ac03b87570}} 
+\index{Coin@{Coin}!set\_lifetime@{set\_lifetime}}
+\index{set\_lifetime@{set\_lifetime}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{set\_lifetime()}{set\_lifetime()}}
+{\footnotesize\ttfamily void Coin\+::set\+\_\+lifetime (\begin{DoxyParamCaption}\item[{int}]{frames }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix la vida temporal de la moneda (en frames). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em frames} & Nombre de frames que viurà la moneda. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+frames $>$= 0. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La moneda es marca com a temporal i s\textquotesingle{}actualitza el nombre de frames de vida. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a89f04704af14ec39bd63e4edf1bf1a88}\label{classCoin_a89f04704af14ec39bd63e4edf1bf1a88}} 
+\index{Coin@{Coin}!set\_y@{set\_y}}
+\index{set\_y@{set\_y}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{set\_y()}{set\_y()}}
+{\footnotesize\ttfamily void Coin\+::set\+\_\+y (\begin{DoxyParamCaption}\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix una nova coordenada Y per a la posició de la moneda. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em y} & Nou valor per a la coordenada Y. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La coordenada Y de la moneda s\textquotesingle{}actualitza. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a490769f772128b02262ddec416119b82}\label{classCoin_a490769f772128b02262ddec416119b82}} 
+\index{Coin@{Coin}!speed@{speed}}
+\index{speed@{speed}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{speed()}{speed()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Coin\+::speed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la velocitat actual de la moneda. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la velocitat. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a0bd4d1345a2fd6ca2154ed8334fc4de6}\label{classCoin_a0bd4d1345a2fd6ca2154ed8334fc4de6}} 
+\index{Coin@{Coin}!to\_remove@{to\_remove}}
+\index{to\_remove@{to\_remove}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{to\_remove()}{to\_remove()}}
+{\footnotesize\ttfamily bool Coin\+::to\+\_\+remove (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si la moneda s\textquotesingle{}ha d\textquotesingle{}eliminar. 
+
+\begin{DoxyReturn}{Returns}
+true si s\textquotesingle{}ha d\textquotesingle{}eliminar, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a7d894277a7abf0cfe68032c49cada3a9}\label{classCoin_a7d894277a7abf0cfe68032c49cada3a9}} 
+\index{Coin@{Coin}!update@{update}}
+\index{update@{update}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Coin\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&}]{platforms,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&}]{pipes }\end{DoxyParamCaption})}
+
+
+
+Actualitza l\textquotesingle{}estat de la moneda (moviment, col·lisions, vida). 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+{\em platforms} & Plataformes del nivell. \\
+\hline
+{\em pipes} & Tubs del nivell. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. Les plataformes i tubs han d\textquotesingle{}estar correctament inicialitzats. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de la moneda pot veure\textquotesingle{}s modificat (posició, vida, col·lisions). 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classCoin_a7ced4d5e8de14d77bb1c028cc8b58f7c}\label{classCoin_a7ced4d5e8de14d77bb1c028cc8b58f7c}} 
+\index{Coin@{Coin}!value@{value}}
+\index{value@{value}!Coin@{Coin}}
+\doxysubsubsection{\texorpdfstring{value()}{value()}}
+{\footnotesize\ttfamily int Coin\+::value (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna el valor de la moneda. 
+
+\begin{DoxyReturn}{Returns}
+Valor de la moneda. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de la moneda. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{coin_8hh}{coin.\+hh}}\item 
+\mbox{\hyperlink{coin_8cc}{coin.\+cc}}\end{DoxyCompactItemize}

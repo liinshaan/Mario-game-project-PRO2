@@ -1,0 +1,98 @@
+\hypertarget{text__render_8hh}{}\doxysection{text\+\_\+render.\+hh File Reference}
+\label{text__render_8hh}\index{text\_render.hh@{text\_render.hh}}
+
+
+Sprites i funcions per pintar números a la finestra.  
+
+
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include \char`\"{}window.\+hh\char`\"{}}\newline
+Include dependency graph for text\+\_\+render.\+hh\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{text__render_8hh__incl}
+\end{center}
+\end{figure}
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=167pt]{text__render_8hh__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{text__render_8hh_a5bb4610a5070b9e299ad994e9dd5b12b}{paint\+\_\+one\+\_\+number}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} cam\+\_\+pos, int num)
+\begin{DoxyCompactList}\small\item\em Dibuixa un número a la finestra utilitzant un sprite. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{text__render_8hh_aa683794406f3186b626067fe8cf0f538}{paint\+\_\+number}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} cam\+\_\+pos, int num, double scale)
+\begin{DoxyCompactList}\small\item\em Dibuixa un número amb múltiples xifres a la finestra. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{text__render_8hh_a6e8e48bd0fb3bc25219d10ff29c77fa0}\label{text__render_8hh_a6e8e48bd0fb3bc25219d10ff29c77fa0}} 
+const std\+::vector$<$ std\+::vector$<$ std\+::vector$<$ int $>$ $>$ $>$ {\bfseries numbers\+\_\+sprites}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Sprites i funcions per pintar números a la finestra. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{text__render_8hh_aa683794406f3186b626067fe8cf0f538}\label{text__render_8hh_aa683794406f3186b626067fe8cf0f538}} 
+\index{text\_render.hh@{text\_render.hh}!paint\_number@{paint\_number}}
+\index{paint\_number@{paint\_number}!text\_render.hh@{text\_render.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_number()}{paint\_number()}}
+{\footnotesize\ttfamily void paint\+\_\+number (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{cam\+\_\+pos,  }\item[{int}]{num,  }\item[{double}]{scale }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Dibuixa un número amb múltiples xifres a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixarà el número. \\
+\hline
+{\em cam\+\_\+pos} & Coordenades relatives a la posició de la càmera on es vol dibuixar el número. \\
+\hline
+{\em num} & El número que es vol dibuixar. \\
+\hline
+{\em scale} & Factor d\textquotesingle{}escalat que determina la mida dels píxels i el separador entre les xifres. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada i num ha de ser un enter positiu. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El número es dibuixa a la finestra, xifra a xifra, amb l\textquotesingle{}escala indicada. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{text__render_8hh_a5bb4610a5070b9e299ad994e9dd5b12b}\label{text__render_8hh_a5bb4610a5070b9e299ad994e9dd5b12b}} 
+\index{text\_render.hh@{text\_render.hh}!paint\_one\_number@{paint\_one\_number}}
+\index{paint\_one\_number@{paint\_one\_number}!text\_render.hh@{text\_render.hh}}
+\doxysubsubsection{\texorpdfstring{paint\_one\_number()}{paint\_one\_number()}}
+{\footnotesize\ttfamily void paint\+\_\+one\+\_\+number (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{cam\+\_\+pos,  }\item[{int}]{num }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Dibuixa un número a la finestra utilitzant un sprite. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Finestra on es dibuixarà el número. \\
+\hline
+{\em cam\+\_\+pos} & Coordenades relatives a la posició de la càmera on es vol dibuixar el número. \\
+\hline
+{\em num} & El número que es vol dibuixar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada i num ha d\textquotesingle{}estar entre 0 i 9. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El número es dibuixa a la finestra a la posició indicada. 
+\end{DoxyPostcond}

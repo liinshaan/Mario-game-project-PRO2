@@ -1,0 +1,378 @@
+\hypertarget{classMario}{}\doxysection{Mario Class Reference}
+\label{classMario}\index{Mario@{Mario}}
+
+
+Classe que representa el personatge principal, \mbox{\hyperlink{classMario}{Mario}}.  
+
+
+
+
+{\ttfamily \#include $<$mario.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMario_a0c6bef4053fc347a4d4af22d41a37601}{Mario}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMario_a0bc34a1f489d6d10905c83fa8e1e72f9}{pos}}, int kleft, int kright, int kjump)
+\begin{DoxyCompactList}\small\item\em Constructor de \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_aee49024d8542a3f425d53b7ca86aefc8}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta \mbox{\hyperlink{classMario}{Mario}} a la finestra. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classMario_a0161e12799cdd5b3e91f57c78a4ad1cd}{has\+\_\+fallen}} () const
+\begin{DoxyCompactList}\small\item\em Indica si \mbox{\hyperlink{classMario}{Mario}} ha caigut fora de la pantalla. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classMario_acf901cbde510113746921d88d2bf0f85}{fell\+\_\+this\+\_\+frame}} ()
+\begin{DoxyCompactList}\small\item\em Indica si \mbox{\hyperlink{classMario}{Mario}} ha caigut en aquest frame. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMario_a0bc34a1f489d6d10905c83fa8e1e72f9}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual de \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a937c629975193c89432ff23cda4c9a51}{change\+\_\+size}} ()
+\begin{DoxyCompactList}\small\item\em Estableix un nou factor d\textquotesingle{}escala i ajusta les dimensions. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classMario_acbd2d4fcf440a4f28af3fab96fdf8eef}{is\+\_\+grown}} ()
+\begin{DoxyCompactList}\small\item\em Indica si \mbox{\hyperlink{classMario}{Mario}} està en estat gran. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a807ce8785091bd609e156292409b376f}{set\+\_\+y}} (int y)
+\begin{DoxyCompactList}\small\item\em Estableix una nova coordenada Y per a la posició de \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classMario_adb7c1e4fe5678628216c3110a8eb10c0}{is\+\_\+grounded}} () const
+\begin{DoxyCompactList}\small\item\em Indica si \mbox{\hyperlink{classMario}{Mario}} està a terra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a970f238b3538fa175b0f73aa29aa2c48}{set\+\_\+grounded}} (bool grounded)
+\begin{DoxyCompactList}\small\item\em Estableix si \mbox{\hyperlink{classMario}{Mario}} està a terra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_ac3b75d0650fb2a149d33fd9f1420da99}{jump}} ()
+\begin{DoxyCompactList}\small\item\em Fa saltar \mbox{\hyperlink{classMario}{Mario}} si està a terra. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a4ac5ea02c489649a5eb9af6c0849e1d5}{update}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&platform, const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&pipes, const std\+::set$<$ \mbox{\hyperlink{classBox}{Box}} $\ast$ $>$ \&boxes)
+\begin{DoxyCompactList}\small\item\em Actualitza l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}} segons les tecles premudes i les col·lisions. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classMario_acdba0e9e6dceaed6a629ad6abd29171e}{get\+\_\+rect}} ()
+\begin{DoxyCompactList}\small\item\em Obtè el rectangle que envolta el \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMario_aefc6402e876b07c4530da356e176573a}{speed}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la velocitat actual de \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a95edaf8905c8838b4974e31205630823}{update\+\_\+safe\+\_\+position}} ()
+\begin{DoxyCompactList}\small\item\em Actualitza la posició segura de \mbox{\hyperlink{classMario}{Mario}} (per tornar-\/hi si cau). \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMario_a4973c156c0e0079f7ad8121b3d681b09}{last\+\_\+safe\+\_\+pos}} ()
+\begin{DoxyCompactList}\small\item\em Retorna la darrera posició segura de \mbox{\hyperlink{classMario}{Mario}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa el personatge principal, \mbox{\hyperlink{classMario}{Mario}}. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classMario_a0c6bef4053fc347a4d4af22d41a37601}\label{classMario_a0c6bef4053fc347a4d4af22d41a37601}} 
+\index{Mario@{Mario}!Mario@{Mario}}
+\index{Mario@{Mario}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{Mario()}{Mario()}}
+{\footnotesize\ttfamily Mario\+::\+Mario (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos,  }\item[{int}]{kleft,  }\item[{int}]{kright,  }\item[{int}]{kjump }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor de \mbox{\hyperlink{classMario}{Mario}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial. \\
+\hline
+{\em kleft} & Tecla per moure a l\textquotesingle{}esquerra. \\
+\hline
+{\em kright} & Tecla per moure a la dreta. \\
+\hline
+{\em kjump} & Tecla per saltar. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+\mbox{\hyperlink{classMario}{Mario}} queda inicialitzat a la posició i amb les tecles indicades. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classMario_a937c629975193c89432ff23cda4c9a51}\label{classMario_a937c629975193c89432ff23cda4c9a51}} 
+\index{Mario@{Mario}!change\_size@{change\_size}}
+\index{change\_size@{change\_size}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{change\_size()}{change\_size()}}
+{\footnotesize\ttfamily void Mario\+::change\+\_\+size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Estableix un nou factor d\textquotesingle{}escala i ajusta les dimensions. 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+\mbox{\hyperlink{classMario}{Mario}} canvia de mida (petit/gran). 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_acf901cbde510113746921d88d2bf0f85}\label{classMario_acf901cbde510113746921d88d2bf0f85}} 
+\index{Mario@{Mario}!fell\_this\_frame@{fell\_this\_frame}}
+\index{fell\_this\_frame@{fell\_this\_frame}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{fell\_this\_frame()}{fell\_this\_frame()}}
+{\footnotesize\ttfamily bool Mario\+::fell\+\_\+this\+\_\+frame (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si \mbox{\hyperlink{classMario}{Mario}} ha caigut en aquest frame. 
+
+\begin{DoxyReturn}{Returns}
+true només el frame en què cau. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Actualitza l\textquotesingle{}estat intern de caiguda de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_acdba0e9e6dceaed6a629ad6abd29171e}\label{classMario_acdba0e9e6dceaed6a629ad6abd29171e}} 
+\index{Mario@{Mario}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Mario\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Obtè el rectangle que envolta el \mbox{\hyperlink{classMario}{Mario}}. 
+
+\begin{DoxyReturn}{Returns}
+Retorna un objecte \char`\"{}\+Rect\char`\"{} que representa el rectangle que envolta \mbox{\hyperlink{classMario}{Mario}}, amb les coordenades (left, top, right, bottom) que defineixen els límits del rectangle. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a0161e12799cdd5b3e91f57c78a4ad1cd}\label{classMario_a0161e12799cdd5b3e91f57c78a4ad1cd}} 
+\index{Mario@{Mario}!has\_fallen@{has\_fallen}}
+\index{has\_fallen@{has\_fallen}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{has\_fallen()}{has\_fallen()}}
+{\footnotesize\ttfamily bool Mario\+::has\+\_\+fallen (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si \mbox{\hyperlink{classMario}{Mario}} ha caigut fora de la pantalla. 
+
+\begin{DoxyReturn}{Returns}
+true si \mbox{\hyperlink{classMario}{Mario}} ha caigut, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_adb7c1e4fe5678628216c3110a8eb10c0}\label{classMario_adb7c1e4fe5678628216c3110a8eb10c0}} 
+\index{Mario@{Mario}!is\_grounded@{is\_grounded}}
+\index{is\_grounded@{is\_grounded}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{is\_grounded()}{is\_grounded()}}
+{\footnotesize\ttfamily bool Mario\+::is\+\_\+grounded (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si \mbox{\hyperlink{classMario}{Mario}} està a terra. 
+
+\begin{DoxyReturn}{Returns}
+true si està a terra, false altrament. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_acbd2d4fcf440a4f28af3fab96fdf8eef}\label{classMario_acbd2d4fcf440a4f28af3fab96fdf8eef}} 
+\index{Mario@{Mario}!is\_grown@{is\_grown}}
+\index{is\_grown@{is\_grown}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{is\_grown()}{is\_grown()}}
+{\footnotesize\ttfamily bool Mario\+::is\+\_\+grown (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Indica si \mbox{\hyperlink{classMario}{Mario}} està en estat gran. 
+
+\begin{DoxyReturn}{Returns}
+true si està gran, false si està petit. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_ac3b75d0650fb2a149d33fd9f1420da99}\label{classMario_ac3b75d0650fb2a149d33fd9f1420da99}} 
+\index{Mario@{Mario}!jump@{jump}}
+\index{jump@{jump}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{jump()}{jump()}}
+{\footnotesize\ttfamily void Mario\+::jump (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Fa saltar \mbox{\hyperlink{classMario}{Mario}} si està a terra. 
+
+\begin{DoxyPrecond}{Precondition}
+\mbox{\hyperlink{classMario}{Mario}} ha d\textquotesingle{}estar a terra. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+\mbox{\hyperlink{classMario}{Mario}} inicia un salt si estava a terra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a4973c156c0e0079f7ad8121b3d681b09}\label{classMario_a4973c156c0e0079f7ad8121b3d681b09}} 
+\index{Mario@{Mario}!last\_safe\_pos@{last\_safe\_pos}}
+\index{last\_safe\_pos@{last\_safe\_pos}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{last\_safe\_pos()}{last\_safe\_pos()}}
+{\footnotesize\ttfamily void Mario\+::last\+\_\+safe\+\_\+pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la darrera posició segura de \mbox{\hyperlink{classMario}{Mario}}. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició segura. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_aee49024d8542a3f425d53b7ca86aefc8}\label{classMario_aee49024d8542a3f425d53b7ca86aefc8}} 
+\index{Mario@{Mario}!paint@{paint}}
+\index{paint@{paint}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Mario\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta \mbox{\hyperlink{classMario}{Mario}} a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+\mbox{\hyperlink{classMario}{Mario}} es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a0bc34a1f489d6d10905c83fa8e1e72f9}\label{classMario_a0bc34a1f489d6d10905c83fa8e1e72f9}} 
+\index{Mario@{Mario}!pos@{pos}}
+\index{pos@{pos}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Mario\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual de \mbox{\hyperlink{classMario}{Mario}}. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a970f238b3538fa175b0f73aa29aa2c48}\label{classMario_a970f238b3538fa175b0f73aa29aa2c48}} 
+\index{Mario@{Mario}!set\_grounded@{set\_grounded}}
+\index{set\_grounded@{set\_grounded}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{set\_grounded()}{set\_grounded()}}
+{\footnotesize\ttfamily void Mario\+::set\+\_\+grounded (\begin{DoxyParamCaption}\item[{bool}]{grounded }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix si \mbox{\hyperlink{classMario}{Mario}} està a terra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em grounded} & Valor booleà. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de grounded de \mbox{\hyperlink{classMario}{Mario}} s\textquotesingle{}actualitza i la velocitat vertical es posa a 0 si grounded és true. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a807ce8785091bd609e156292409b376f}\label{classMario_a807ce8785091bd609e156292409b376f}} 
+\index{Mario@{Mario}!set\_y@{set\_y}}
+\index{set\_y@{set\_y}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{set\_y()}{set\_y()}}
+{\footnotesize\ttfamily void Mario\+::set\+\_\+y (\begin{DoxyParamCaption}\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix una nova coordenada Y per a la posició de \mbox{\hyperlink{classMario}{Mario}}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em y} & Nou valor per a la coordenada Y. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La coordenada Y de \mbox{\hyperlink{classMario}{Mario}} s\textquotesingle{}actualitza. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_aefc6402e876b07c4530da356e176573a}\label{classMario_aefc6402e876b07c4530da356e176573a}} 
+\index{Mario@{Mario}!speed@{speed}}
+\index{speed@{speed}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{speed()}{speed()}}
+{\footnotesize\ttfamily const \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Mario\+::speed (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la velocitat actual de \mbox{\hyperlink{classMario}{Mario}}. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la velocitat. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a4ac5ea02c489649a5eb9af6c0849e1d5}\label{classMario_a4ac5ea02c489649a5eb9af6c0849e1d5}} 
+\index{Mario@{Mario}!update@{update}}
+\index{update@{update}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Mario\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&}]{platform,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&}]{pipes,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classBox}{Box}} $\ast$ $>$ \&}]{boxes }\end{DoxyParamCaption})}
+
+
+
+Actualitza l\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}} segons les tecles premudes i les col·lisions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+{\em platform} & Plataformes del nivell. \\
+\hline
+{\em pipes} & Tubs del nivell. \\
+\hline
+{\em boxes} & Caixes del nivell. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra, plataformes, tubs i caixes han d\textquotesingle{}estar inicialitzats. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de \mbox{\hyperlink{classMario}{Mario}} pot veure\textquotesingle{}s modificat (posició, velocitat, col·lisions). 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMario_a95edaf8905c8838b4974e31205630823}\label{classMario_a95edaf8905c8838b4974e31205630823}} 
+\index{Mario@{Mario}!update\_safe\_position@{update\_safe\_position}}
+\index{update\_safe\_position@{update\_safe\_position}!Mario@{Mario}}
+\doxysubsubsection{\texorpdfstring{update\_safe\_position()}{update\_safe\_position()}}
+{\footnotesize\ttfamily void Mario\+::update\+\_\+safe\+\_\+position (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Actualitza la posició segura de \mbox{\hyperlink{classMario}{Mario}} (per tornar-\/hi si cau). 
+
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+Pot actualitzar la darrera posició segura de \mbox{\hyperlink{classMario}{Mario}}. 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{mario_8hh}{mario.\+hh}}\item 
+\mbox{\hyperlink{mario_8cc}{mario.\+cc}}\end{DoxyCompactItemize}

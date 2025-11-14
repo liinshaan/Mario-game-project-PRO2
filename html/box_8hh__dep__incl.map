@@ -1,0 +1,9 @@
+<map id="box.hh" name="box.hh">
+<area shape="rect" id="node1" title="Classe que representa una caixa (Box) del joc." alt="" coords="73,5,140,32"/>
+<area shape="rect" id="node2" href="$box_8cc.html" title="Implementació de la classe Box per a les caixes misterioses del joc." alt="" coords="5,80,69,107"/>
+<area shape="rect" id="node3" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="62,155,141,181"/>
+<area shape="rect" id="node5" href="$mario_8hh.html" title="Declaració de la classe Mario per al personatge principal del joc." alt="" coords="153,80,233,107"/>
+<area shape="rect" id="node4" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="63,229,140,256"/>
+<area shape="rect" id="node6" href="$coin_8cc.html" title="Implementació de la classe Coin per a les monedes del joc." alt="" coords="165,155,232,181"/>
+<area shape="rect" id="node7" href="$mario_8cc.html" title="Implementació de la classe Mario i la seva lògica de moviment i col·lisions." alt="" coords="257,155,335,181"/>
+</map>

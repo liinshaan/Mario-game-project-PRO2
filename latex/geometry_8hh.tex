@@ -1,0 +1,51 @@
+\hypertarget{geometry_8hh}{}\doxysection{geometry.\+hh File Reference}
+\label{geometry_8hh}\index{geometry.hh@{geometry.hh}}
+
+
+Estructures bàsiques de geometria\+: punts i rectangles.  
+
+
+This graph shows which files directly or indirectly include this file\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{geometry_8hh__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}
+\begin{DoxyCompactList}\small\item\em Representa un punt al pla. \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}}
+\begin{DoxyCompactList}\small\item\em Representa un rectangle al pla. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{geometry_8hh_a78c0f647b95541bca2ac64c50c32fe07}{pro2\+::operator$<$}} (const Pt \&a, const Pt \&b)
+\begin{DoxyCompactList}\small\item\em Compara dos punts del pla. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Estructures bàsiques de geometria\+: punts i rectangles. 
+
+
+
+\doxysubsection{Function Documentation}
+\mbox{\Hypertarget{geometry_8hh_a78c0f647b95541bca2ac64c50c32fe07}\label{geometry_8hh_a78c0f647b95541bca2ac64c50c32fe07}} 
+\index{geometry.hh@{geometry.hh}!operator$<$@{operator$<$}}
+\index{operator$<$@{operator$<$}!geometry.hh@{geometry.hh}}
+\doxysubsubsection{\texorpdfstring{operator$<$()}{operator<()}}
+{\footnotesize\ttfamily bool pro2\+::operator$<$ (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structpro2_1_1Pt}{Pt}} \&}]{a,  }\item[{const \mbox{\hyperlink{structpro2_1_1Pt}{Pt}} \&}]{b }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Compara dos punts del pla. 
+
+La comparació és necessària per poder fer servir {\ttfamily Pt} com a clau d\textquotesingle{}un {\ttfamily map}. La comparació utilitza primer la coordenada {\ttfamily x} (com si fos més \char`\"{}important\char`\"{}), i, quan les {\ttfamily x}s són iguals, la coordenada {\ttfamily y}. \begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat dels punts. 
+\end{DoxyPostcond}

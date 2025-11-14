@@ -1,0 +1,235 @@
+\hypertarget{classMushroom}{}\doxysection{Mushroom Class Reference}
+\label{classMushroom}\index{Mushroom@{Mushroom}}
+
+
+Classe que representa un bolet (mushroom) al joc.  
+
+
+
+
+{\ttfamily \#include $<$mushroom.\+hh$>$}
+
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMushroom_abcb3881e48697a3d3d740016bf2c038b}{Mushroom}} (\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMushroom_afdd60e4db504c3abf651e2077449bd0b}{pos}}, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} speed, int \mbox{\hyperlink{classMushroom_af1b9a512cb1a24bbdc72eb459498e2b5}{type}})
+\begin{DoxyCompactList}\small\item\em Constructor del bolet. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMushroom_a796ed6732e6e448758797587750bf7ff}{paint}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window) const
+\begin{DoxyCompactList}\small\item\em Pinta el bolet a la finestra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} \mbox{\hyperlink{classMushroom_afdd60e4db504c3abf651e2077449bd0b}{pos}} () const
+\begin{DoxyCompactList}\small\item\em Retorna la posició actual del bolet. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMushroom_a90e788c6e7560ad86b0f8278191cdec9}{set\+\_\+y}} (int y)
+\begin{DoxyCompactList}\small\item\em Estableix una nova coordenada Y per a la posició del bolet. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMushroom_a4fd0396369f3ff92360b37da94e75e0e}{set\+\_\+grounded}} (bool grounded)
+\begin{DoxyCompactList}\small\item\em Estableix si el bolet està a terra. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{mushroom_8hh_ac762fb5d780b2fda2b6963bc3815c88c}{Mushroom\+Type}} \mbox{\hyperlink{classMushroom_af1b9a512cb1a24bbdc72eb459498e2b5}{type}} () const
+\begin{DoxyCompactList}\small\item\em Retorna el tipus de bolet. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMushroom_a734c3f26ca84c706e5c08944d1c3e48c}{update}} (\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&window, const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&platforms, const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&pipes, \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} mario\+\_\+pos)
+\begin{DoxyCompactList}\small\item\em Actualitza l\textquotesingle{}estat del bolet (moviment, col·lisions) \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} \mbox{\hyperlink{classMushroom_a2279fd6493e0f2a1996442631b885f60}{get\+\_\+rect}} () const
+\begin{DoxyCompactList}\small\item\em Obtè el rectangle que envolta el bolet. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classMushroom_abad8eafa0d98021607b91a9d8b5f8079}{jump}} ()
+\begin{DoxyCompactList}\small\item\em Fa saltar el bolet si està a terra. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Classe que representa un bolet (mushroom) al joc. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classMushroom_abcb3881e48697a3d3d740016bf2c038b}\label{classMushroom_abcb3881e48697a3d3d740016bf2c038b}} 
+\index{Mushroom@{Mushroom}!Mushroom@{Mushroom}}
+\index{Mushroom@{Mushroom}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{Mushroom()}{Mushroom()}}
+{\footnotesize\ttfamily Mushroom\+::\+Mushroom (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{pos,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{speed,  }\item[{int}]{type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Constructor del bolet. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & Posició inicial. \\
+\hline
+{\em speed} & Velocitat inicial. \\
+\hline
+{\em type} & Tipus de bolet (0 = Classic, 1 = Follower). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El bolet queda inicialitzat amb la posició, velocitat i tipus indicats. 
+\end{DoxyPostcond}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classMushroom_a2279fd6493e0f2a1996442631b885f60}\label{classMushroom_a2279fd6493e0f2a1996442631b885f60}} 
+\index{Mushroom@{Mushroom}!get\_rect@{get\_rect}}
+\index{get\_rect@{get\_rect}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{get\_rect()}{get\_rect()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Rect}{pro2\+::\+Rect}} Mushroom\+::get\+\_\+rect (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Obtè el rectangle que envolta el bolet. 
+
+\begin{DoxyReturn}{Returns}
+Rectangle amb les coordenades del bolet. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del bolet. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_abad8eafa0d98021607b91a9d8b5f8079}\label{classMushroom_abad8eafa0d98021607b91a9d8b5f8079}} 
+\index{Mushroom@{Mushroom}!jump@{jump}}
+\index{jump@{jump}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{jump()}{jump()}}
+{\footnotesize\ttfamily void Mushroom\+::jump (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Fa saltar el bolet si està a terra. 
+
+\begin{DoxyPrecond}{Precondition}
+El bolet ha d\textquotesingle{}estar a terra. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El bolet inicia un salt si estava a terra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_a796ed6732e6e448758797587750bf7ff}\label{classMushroom_a796ed6732e6e448758797587750bf7ff}} 
+\index{Mushroom@{Mushroom}!paint@{paint}}
+\index{paint@{paint}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{paint()}{paint()}}
+{\footnotesize\ttfamily void Mushroom\+::paint (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window }\end{DoxyParamCaption}) const}
+
+
+
+Pinta el bolet a la finestra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra ha d\textquotesingle{}estar inicialitzada. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+El bolet es dibuixa a la finestra. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_afdd60e4db504c3abf651e2077449bd0b}\label{classMushroom_afdd60e4db504c3abf651e2077449bd0b}} 
+\index{Mushroom@{Mushroom}!pos@{pos}}
+\index{pos@{pos}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{pos()}{pos()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}} Mushroom\+::pos (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna la posició actual del bolet. 
+
+\begin{DoxyReturn}{Returns}
+Punt amb la posició. 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del bolet. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_a4fd0396369f3ff92360b37da94e75e0e}\label{classMushroom_a4fd0396369f3ff92360b37da94e75e0e}} 
+\index{Mushroom@{Mushroom}!set\_grounded@{set\_grounded}}
+\index{set\_grounded@{set\_grounded}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{set\_grounded()}{set\_grounded()}}
+{\footnotesize\ttfamily void Mushroom\+::set\+\_\+grounded (\begin{DoxyParamCaption}\item[{bool}]{grounded }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix si el bolet està a terra. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em grounded} & Valor booleà. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat de grounded del bolet s\textquotesingle{}actualitza i la velocitat vertical es posa a 0 si grounded és true. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_a90e788c6e7560ad86b0f8278191cdec9}\label{classMushroom_a90e788c6e7560ad86b0f8278191cdec9}} 
+\index{Mushroom@{Mushroom}!set\_y@{set\_y}}
+\index{set\_y@{set\_y}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{set\_y()}{set\_y()}}
+{\footnotesize\ttfamily void Mushroom\+::set\+\_\+y (\begin{DoxyParamCaption}\item[{int}]{y }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Estableix una nova coordenada Y per a la posició del bolet. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em y} & Nou valor per a la coordenada Y. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+La coordenada Y del bolet s\textquotesingle{}actualitza. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_af1b9a512cb1a24bbdc72eb459498e2b5}\label{classMushroom_af1b9a512cb1a24bbdc72eb459498e2b5}} 
+\index{Mushroom@{Mushroom}!type@{type}}
+\index{type@{type}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{type()}{type()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{mushroom_8hh_ac762fb5d780b2fda2b6963bc3815c88c}{Mushroom\+Type}} Mushroom\+::type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Retorna el tipus de bolet. 
+
+\begin{DoxyReturn}{Returns}
+Tipus de bolet (Classic o Follower). 
+\end{DoxyReturn}
+\begin{DoxyPrecond}{Precondition}
+Cap. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+No modifica l\textquotesingle{}estat del bolet. 
+\end{DoxyPostcond}
+\mbox{\Hypertarget{classMushroom_a734c3f26ca84c706e5c08944d1c3e48c}\label{classMushroom_a734c3f26ca84c706e5c08944d1c3e48c}} 
+\index{Mushroom@{Mushroom}!update@{update}}
+\index{update@{update}!Mushroom@{Mushroom}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily void Mushroom\+::update (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classpro2_1_1Window}{pro2\+::\+Window}} \&}]{window,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPlatform}{Platform}} $\ast$ $>$ \&}]{platforms,  }\item[{const std\+::set$<$ \mbox{\hyperlink{classPipes}{Pipes}} $\ast$ $>$ \&}]{pipes,  }\item[{\mbox{\hyperlink{structpro2_1_1Pt}{pro2\+::\+Pt}}}]{mario\+\_\+pos }\end{DoxyParamCaption})}
+
+
+
+Actualitza l\textquotesingle{}estat del bolet (moviment, col·lisions) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & Referència a la finestra. \\
+\hline
+{\em platforms} & Plataformes del nivell. \\
+\hline
+{\em pipes} & Tubs del nivell. \\
+\hline
+{\em mario\+\_\+pos} & Posició actual de \mbox{\hyperlink{classMario}{Mario}}. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyPrecond}{Precondition}
+La finestra, plataformes i tubs han d\textquotesingle{}estar inicialitzats. 
+\end{DoxyPrecond}
+\begin{DoxyPostcond}{Postcondition}
+L\textquotesingle{}estat del bolet pot veure\textquotesingle{}s modificat (posició, velocitat, col·lisions). 
+\end{DoxyPostcond}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{mushroom_8hh}{mushroom.\+hh}}\item 
+\mbox{\hyperlink{mushroom_8cc}{mushroom.\+cc}}\end{DoxyCompactItemize}

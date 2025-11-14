@@ -1,0 +1,5 @@
+<map id="text_render.hh" name="text_render.hh">
+<area shape="rect" id="node1" title="Sprites i funcions per pintar números a la finestra." alt="" coords="5,5,121,32"/>
+<area shape="rect" id="node2" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="24,80,103,107"/>
+<area shape="rect" id="node3" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="25,155,102,181"/>
+</map>

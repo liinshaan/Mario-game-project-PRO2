@@ -1,0 +1,20 @@
+<map id="platform.hh" name="platform.hh">
+<area shape="rect" id="node1" title="Declaració de la classe Platform per a les plataformes del joc." alt="" coords="463,5,561,32"/>
+<area shape="rect" id="node2" href="$cloud_8hh.html" title="Declaració de la classe Cloud per als núvols decoratius del joc." alt="" coords="19,80,96,107"/>
+<area shape="rect" id="node4" href="$game_8hh.html" title="Classe principal del joc, gestiona tots els objectes i la lògica principal." alt="" coords="459,304,538,331"/>
+<area shape="rect" id="node6" href="$coin_8hh.html" title="Classe que representa una moneda al joc." alt="" coords="600,229,669,256"/>
+<area shape="rect" id="node8" href="$heart_8hh.html" title="Declaració de la classe Heart per a les vides del joc." alt="" coords="221,80,297,107"/>
+<area shape="rect" id="node10" href="$mario_8hh.html" title="Declaració de la classe Mario per al personatge principal del joc." alt="" coords="880,229,960,256"/>
+<area shape="rect" id="node12" href="$mountain_8hh.html" title="Declaració de la classe Mountain per a les muntanyes decoratives del joc." alt="" coords="371,80,475,107"/>
+<area shape="rect" id="node14" href="$mushroom_8hh.html" title="Declaració de la classe Mushroom per als bolets del joc." alt="" coords="749,155,861,181"/>
+<area shape="rect" id="node16" href="$pipes_8hh.html" title="Declaració de la classe Pipes per als tubs del joc." alt="" coords="621,80,699,107"/>
+<area shape="rect" id="node18" href="$platform_8cc.html" title="Implementació de la classe Platform per a les plataformes del joc." alt="" coords="987,80,1083,107"/>
+<area shape="rect" id="node3" href="$cloud_8cc.html" title="Implementació de la classe Cloud per als núvols decoratius del joc." alt="" coords="21,155,96,181"/>
+<area shape="rect" id="node5" href="$game_8cc.html" title="Implementació de la classe Game i la lògica principal del joc." alt="" coords="460,379,537,405"/>
+<area shape="rect" id="node7" href="$coin_8cc.html" title="Implementació de la classe Coin per a les monedes del joc." alt="" coords="664,304,731,331"/>
+<area shape="rect" id="node9" href="$heart_8cc.html" title="Implementació de la classe Heart per a les vides del joc." alt="" coords="221,155,296,181"/>
+<area shape="rect" id="node11" href="$mario_8cc.html" title="Implementació de la classe Mario i la seva lògica de moviment i col·lisions." alt="" coords="881,304,959,331"/>
+<area shape="rect" id="node13" href="$mountain_8cc.html" title="Implementació de la classe Mountain per a les muntanyes decoratives del joc." alt="" coords="371,155,474,181"/>
+<area shape="rect" id="node15" href="$mushroom_8cc.html" title="Implementació de la classe Mushroom per als bolets del joc." alt="" coords="745,229,855,256"/>
+<area shape="rect" id="node17" href="$pipes_8cc.html" title="Implementació de la classe Pipes per als tubs del joc." alt="" coords="600,155,675,181"/>
+</map>

@@ -1,0 +1,49 @@
+\hypertarget{index_intro_section}{}\doxysection{Introducció}\label{index_intro_section}
+Aquest projecte és un videojoc inspirat en \mbox{\hyperlink{classMario}{Mario}}, desenvolupat com a part de l\textquotesingle{}assignatura de Programació 2 (PRO2). L\textquotesingle{}objectiu principal és implementar un joc en 2D on el personatge principal, en \mbox{\hyperlink{classMario}{Mario}}, interacciona amb diferents elements de l\textquotesingle{}entorn, com plataformes, tubs (pipes), caixes misterioses, monedes i enemics.\hypertarget{index_features_section}{}\doxysection{Característiques principals}\label{index_features_section}
+
+\begin{DoxyItemize}
+\item {\bfseries{Moviment de \mbox{\hyperlink{classMario}{Mario}}}}\+: \mbox{\hyperlink{classMario}{Mario}} pot moure\textquotesingle{}s cap a l\textquotesingle{}esquerra, la dreta i saltar.
+\item {\bfseries{Interacció amb l\textquotesingle{}entorn}}\+:
+\begin{DoxyItemize}
+\item \mbox{\hyperlink{classMario}{Mario}} pot caminar i saltar sobre plataformes i tubs.
+\item Pot recollir objectes com bolets (mushrooms) per fer-\/se gran (només el primer bolet clàssic el fa créixer). Si agafa més bolets clàssics li suma 5 punts.
+\item Pot agafar monedes per acumular punts que es mostren a la pantalla.
+\item Pot interactuar amb caixes misterioses per activar esdeveniments (monedes, bolets clàssics o followers).
+\item Els bolets followers persegueixen a \mbox{\hyperlink{classMario}{Mario}} i li poden fer perdre una vida.
+\end{DoxyItemize}
+\item {\bfseries{Càmera dinàmica}}\+: La càmera segueix \mbox{\hyperlink{classMario}{Mario}} mentre es mou pel nivell.
+\item {\bfseries{Elements visuals}}\+: Núvols, muntanyes i cors decoren l\textquotesingle{}entorn. Els cors representen les vides de \mbox{\hyperlink{classMario}{Mario}}.
+\item {\bfseries{Sistema de puntuació}}\+: Hi ha un comptador de monedes recollides per \mbox{\hyperlink{classMario}{Mario}}.
+\item {\bfseries{Gestió de vides}}\+: \mbox{\hyperlink{classMario}{Mario}} perd una vida si cau o si el toca un bolet follower.
+\item {\bfseries{Pantalla de pausa i de \mbox{\hyperlink{classGame}{Game}} Over}}.
+\end{DoxyItemize}\hypertarget{index_structure_section}{}\doxysection{Estructura del projecte}\label{index_structure_section}
+El projecte està organitzat en les següents classes principals\+:
+\begin{DoxyItemize}
+\item {\bfseries{\mbox{\hyperlink{classGame}{Game}}}}\+: Classe principal que gestiona el flux del joc, incloent l’actualització dels objectes, la càmera i el renderitzat.
+\item {\bfseries{\mbox{\hyperlink{classMario}{Mario}}}}\+: Representa el personatge principal, incloent el seu moviment, col·lisions i estat (petit/gran).
+\item {\bfseries{\mbox{\hyperlink{classPlatform}{Platform}}}}\+: Defineix les plataformes sobre les quals \mbox{\hyperlink{classMario}{Mario}} pot caminar.
+\item {\bfseries{\mbox{\hyperlink{classPipes}{Pipes}}}}\+: Representa les canonades amb les quals \mbox{\hyperlink{classMario}{Mario}} pot interactuar.
+\item {\bfseries{\mbox{\hyperlink{classBox}{Box}}}}\+: Representa les caixes misterioses que activen esdeveniments en ser colpejades des de sota.
+\item {\bfseries{\mbox{\hyperlink{classMushroom}{Mushroom}}}}\+: Representa els bolets (clàssic i follower) que \mbox{\hyperlink{classMario}{Mario}} pot recollir o que el poden atacar.
+\item {\bfseries{\mbox{\hyperlink{classCoin}{Coin}}}}\+: Representa les monedes que \mbox{\hyperlink{classMario}{Mario}} pot recollir.
+\item {\bfseries{\mbox{\hyperlink{classHeart}{Heart}}, \mbox{\hyperlink{classCloud}{Cloud}}, \mbox{\hyperlink{classMountain}{Mountain}}}}\+: Elements decoratius de l’entorn.
+\end{DoxyItemize}\hypertarget{index_usage_section}{}\doxysection{Ús}\label{index_usage_section}
+
+\begin{DoxyItemize}
+\item {\bfseries{Controls}}\+:
+\begin{DoxyItemize}
+\item Fletxa esquerra\+: Moure \mbox{\hyperlink{classMario}{Mario}} cap a l’esquerra.
+\item Fletxa dreta\+: Moure \mbox{\hyperlink{classMario}{Mario}} cap a la dreta.
+\item Fletxa amunt\+: Saltar.
+\item Tecla \textquotesingle{}P\textquotesingle{}\+: Pausar o reprendre el joc.
+\item Tecla \textquotesingle{}Escape\textquotesingle{}\+: Sortir del joc.
+\end{DoxyItemize}
+\item {\bfseries{Objectiu}}\+:
+\begin{DoxyItemize}
+\item Recull bolets i monedes per augmentar la teva puntuació.
+\item Interactua amb les caixes misterioses per obtenir recompenses o desafiaments.
+\item Evita caure fora de les plataformes i sobreviu als bolets followers.
+\end{DoxyItemize}
+\end{DoxyItemize}
+
+Projecte desenvolupat per Linshan Yang com a part de l’assignatura de Programació 2 (PRO2) en la FIB UPC. 
